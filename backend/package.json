@@ -7,7 +7,8 @@
     "scripts": {
         "start": "node server.js",
         "dev": "node --watch server.js",
-        "crear-usuarios": "node scripts/crear-usuarios-prueba.js"
+        "crear-usuarios": "node scripts/crear-usuarios-prueba.js",
+        "crear-admin": "node scripts/crear-usuario-admin.js"
     },
     "keywords": [
         "express",

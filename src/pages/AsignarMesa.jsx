@@ -156,7 +156,7 @@ const AsignarMesa = () => {
     if (loading) {
         return (
             <div className="p-8 flex items-center justify-center">
-                <Loader className="w-8 h-8 animate-spin text-[#1E3A8A]" />
+                <Loader className="w-8 h-8 animate-spin text-[#B91C1C]" />
             </div>
         );
     }
@@ -207,7 +207,7 @@ const AsignarMesa = () => {
                             <select
                                 value={selectedDelegado}
                                 onChange={(e) => setSelectedDelegado(e.target.value)}
-                                className="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:outline-none focus:border-[#1E3A8A] transition"
+                                className="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:outline-none focus:border-[#B91C1C] transition"
                             >
                                 <option value="">-- Selecciona un delegado --</option>
                                 {delegados.map((d) => (
@@ -226,7 +226,7 @@ const AsignarMesa = () => {
                             <select
                                 value={selectedMesa}
                                 onChange={(e) => setSelectedMesa(e.target.value)}
-                                className="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:outline-none focus:border-[#1E3A8A] transition"
+                                className="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:outline-none focus:border-[#B91C1C] transition"
                             >
                                 <option value="">-- Selecciona una mesa --</option>
                                 {mesas.map((m) => (
@@ -241,7 +241,7 @@ const AsignarMesa = () => {
                     <button
                         type="submit"
                         disabled={submitting}
-                        className="w-full bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white font-bold py-3 px-6 rounded-lg hover:shadow-lg transition-all duration-200 flex items-center justify-center gap-2 disabled:opacity-50"
+                        className="w-full bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white font-bold py-3 px-6 rounded-lg hover:shadow-lg transition-all duration-200 flex items-center justify-center gap-2 disabled:opacity-50"
                     >
                         {submitting ? (
                             <>
@@ -260,7 +260,7 @@ const AsignarMesa = () => {
 
             {/* Listado de Asignaciones */}
             <div className="bg-white rounded-xl shadow-lg overflow-hidden">
-                <div className="bg-gradient-to-r from-[#1E3A8A] to-[#152a63] px-8 py-4">
+                <div className="bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] px-8 py-4">
                     <h2 className="text-xl font-bold text-white">Asignaciones Actuales</h2>
                 </div>
 

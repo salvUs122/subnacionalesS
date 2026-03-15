@@ -354,7 +354,7 @@ const HistorialActas = () => {
     const getEstadoBadge = (estado) => {
         const estados = {
             registrada: { 
-                color: 'bg-[#1E3A8A] bg-opacity-10 text-[#1E3A8A] border border-[#1E3A8A] border-opacity-30', 
+                color: 'bg-[#B91C1C] bg-opacity-10 text-[#B91C1C] border border-[#B91C1C] border-opacity-30', 
                 icon: Clock, 
                 label: 'Registrada' 
             },
@@ -396,7 +396,7 @@ const HistorialActas = () => {
             {/* Header con diseño mejorado */}
             <div className="mb-8">
                 <div className="flex items-start gap-4">
-                    <div className="w-14 h-14 bg-gradient-to-br from-[#1E3A8A] to-[#152a63] rounded-2xl shadow-lg flex items-center justify-center">
+                    <div className="w-14 h-14 bg-gradient-to-br from-[#B91C1C] to-[#7F1D1D] rounded-2xl shadow-lg flex items-center justify-center">
                         <FileText className="w-8 h-8 text-white" />
                     </div>
                     <div>
@@ -408,19 +408,19 @@ const HistorialActas = () => {
                         </p>
                     </div>
                 </div>
-                <div className="w-32 h-1 bg-gradient-to-r from-[#1E3A8A] to-[#F59E0B] rounded-full mt-4 ml-4"></div>
+                <div className="w-32 h-1 bg-gradient-to-r from-[#B91C1C] to-[#F59E0B] rounded-full mt-4 ml-4"></div>
             </div>
 
-            {/* Estadísticas con diseño NGP */}
+            {/* Estadísticas con diseño UNIDOS */}
             <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
-                <div className="bg-white rounded-2xl shadow-lg p-6 border-l-4 border-[#1E3A8A] hover:shadow-xl transition-all">
+                <div className="bg-white rounded-2xl shadow-lg p-6 border-l-4 border-[#B91C1C] hover:shadow-xl transition-all">
                     <div className="flex items-center gap-3 mb-2">
-                        <div className="p-2 bg-[#1E3A8A] bg-opacity-10 rounded-lg">
-                            <FileText className="w-5 h-5 text-[#1E3A8A]" />
+                        <div className="p-2 bg-[#B91C1C] bg-opacity-10 rounded-lg">
+                            <FileText className="w-5 h-5 text-[#B91C1C]" />
                         </div>
                         <span className="text-gray-600 font-semibold">Total Actas</span>
                     </div>
-                    <p className="text-4xl font-black text-[#1E3A8A]">{estadisticas.total}</p>
+                    <p className="text-4xl font-black text-[#B91C1C]">{estadisticas.total}</p>
                 </div>
 
                 <div className="bg-white rounded-2xl shadow-lg p-6 border-l-4 border-[#F59E0B] hover:shadow-xl transition-all">
@@ -435,14 +435,14 @@ const HistorialActas = () => {
 
                
 
-                <div className="bg-white rounded-2xl shadow-lg p-6 border-l-4 border-[#1E3A8A] hover:shadow-xl transition-all">
+                <div className="bg-white rounded-2xl shadow-lg p-6 border-l-4 border-[#B91C1C] hover:shadow-xl transition-all">
                     <div className="flex items-center gap-3 mb-2">
-                        <div className="p-2 bg-[#1E3A8A] bg-opacity-10 rounded-lg">
-                            <TrendingUp className="w-5 h-5 text-[#1E3A8A]" />
+                        <div className="p-2 bg-[#B91C1C] bg-opacity-10 rounded-lg">
+                            <TrendingUp className="w-5 h-5 text-[#B91C1C]" />
                         </div>
                         <span className="text-gray-600 font-semibold">Votos Totales</span>
                     </div>
-                    <p className="text-4xl font-black text-[#1E3A8A]">
+                    <p className="text-4xl font-black text-[#B91C1C]">
                         {actas.reduce((sum, a) => sum + (parseInt(a.votos_totales) || 0), 0).toLocaleString()}
                     </p>
                 </div>
@@ -459,7 +459,7 @@ const HistorialActas = () => {
                                 placeholder="Buscar por mesa, recinto o distrito..."
                                 value={busqueda}
                                 onChange={(e) => setBusqueda(e.target.value)}
-                                className="w-full pl-10 pr-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#1E3A8A] focus:outline-none transition"
+                                className="w-full pl-10 pr-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#B91C1C] focus:outline-none transition"
                             />
                         </div>
                     </div>
@@ -472,8 +472,8 @@ const HistorialActas = () => {
                 {loading ? (
                     <div className="p-16 text-center">
                         <div className="relative">
-                            <div className="w-16 h-16 border-4 border-gray-200 border-t-[#1E3A8A] rounded-full animate-spin mx-auto mb-4"></div>
-                            <FileText className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-[#1E3A8A] w-6 h-6" />
+                            <div className="w-16 h-16 border-4 border-gray-200 border-t-[#B91C1C] rounded-full animate-spin mx-auto mb-4"></div>
+                            <FileText className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-[#B91C1C] w-6 h-6" />
                         </div>
                         <p className="text-gray-600 font-medium">Cargando actas...</p>
                     </div>
@@ -490,7 +490,7 @@ const HistorialActas = () => {
                 ) : (
                     <div className="overflow-x-auto">
                         <table className="w-full">
-                            <thead className="bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white">
+                            <thead className="bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white">
                                 <tr>
                                     <th className="px-6 py-4 text-left text-xs font-bold uppercase">Mesa</th>
                                     <th className="px-6 py-4 text-left text-xs font-bold uppercase">Recinto</th>
@@ -506,12 +506,12 @@ const HistorialActas = () => {
                                 {actasFiltradas.map((acta, index) => (
                                     <tr 
                                         key={acta.id_acta} 
-                                        className={`${index % 2 === 0 ? 'bg-white' : 'bg-gray-50'} hover:bg-[#1E3A8A] hover:bg-opacity-5 transition-colors group`}
+                                        className={`${index % 2 === 0 ? 'bg-white' : 'bg-gray-50'} hover:bg-[#B91C1C] hover:bg-opacity-5 transition-colors group`}
                                     >
                                         <td className="px-6 py-4">
                                             <div className="flex items-center gap-2">
-                                                <Grid3x3 className="w-4 h-4 text-[#1E3A8A]" />
-                                                <span className="font-bold text-gray-900 group-hover:text-[#1E3A8A] transition-colors">
+                                                <Grid3x3 className="w-4 h-4 text-[#B91C1C]" />
+                                                <span className="font-bold text-gray-900 group-hover:text-[#B91C1C] transition-colors">
                                                     {acta.codigo_mesa}
                                                 </span>
                                             </div>
@@ -530,14 +530,14 @@ const HistorialActas = () => {
                                         </td>
                                         <td className="px-6 py-4">
                                             <div className="flex items-center gap-2">
-                                                <User className="w-4 h-4 text-[#1E3A8A]" />
+                                                <User className="w-4 h-4 text-[#B91C1C]" />
                                                 <span className="text-sm text-gray-600">{acta.nombre_usuario}</span>
                                             </div>
                                         </td>
                                         <td className="px-6 py-4">
                                             <div className="flex flex-col gap-1">
                                                 <div className="flex items-center gap-2">
-                                                    <Calendar className="w-4 h-4 text-[#1E3A8A]" />
+                                                    <Calendar className="w-4 h-4 text-[#B91C1C]" />
                                                     <span className="text-sm text-gray-600">
                                                         {acta.fecha_registro ? new Date(acta.fecha_registro).toLocaleDateString('es-BO', {
                                                             day: '2-digit',
@@ -568,7 +568,7 @@ const HistorialActas = () => {
                                         </td>
                                         <td className="px-6 py-4">
                                             <div className="text-center">
-                                                <span className="font-bold text-[#1E3A8A]">{acta.votos_totales || 0}</span>
+                                                <span className="font-bold text-[#B91C1C]">{acta.votos_totales || 0}</span>
                                                 <div className="text-xs text-gray-500">
                                                     N: <span className="text-red-600">{acta.votos_nulos || 0}</span> | 
                                                     B: <span className="text-[#F59E0B]">{acta.votos_blancos || 0}</span>
@@ -582,7 +582,7 @@ const HistorialActas = () => {
                                             <div className="flex items-center gap-2">
                                                 <button
                                                     onClick={() => cargarDetalleActa(acta.id_acta)}
-                                                    className="flex items-center gap-2 px-3 py-2 bg-[#1E3A8A] bg-opacity-10 hover:bg-opacity-20 text-[#1E3A8A] rounded-lg transition text-sm font-semibold"
+                                                    className="flex items-center gap-2 px-3 py-2 bg-[#B91C1C] bg-opacity-10 hover:bg-opacity-20 text-[#B91C1C] rounded-lg transition text-sm font-semibold"
                                                 >
                                                     <Eye className="w-4 h-4" />
                                                     Ver
@@ -611,11 +611,11 @@ const HistorialActas = () => {
                 )}
             </div>
 
-            {/* Modal de Detalle con diseño NGP */}
+            {/* Modal de Detalle con diseño UNIDOS */}
             {mostrarDetalle && actaSeleccionada && (
                 <div className="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 flex items-center justify-center p-4 animate-fadeIn">
                     <div className="bg-white rounded-2xl shadow-2xl w-full max-w-4xl max-h-[90vh] overflow-y-auto">
-                        <div className="sticky top-0 bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white z-10 px-6 py-4 rounded-t-2xl">
+                        <div className="sticky top-0 bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white z-10 px-6 py-4 rounded-t-2xl">
                             <div className="flex items-center justify-between">
                                 <div className="flex items-center gap-3">
                                     <div className="w-10 h-10 bg-white/10 rounded-xl flex items-center justify-center">
@@ -652,14 +652,14 @@ const HistorialActas = () => {
                         <div className="p-6">
                             {/* Información del Acta */}
                             <div className="bg-gray-50 rounded-xl p-5 mb-6 border border-gray-200">
-                                <h3 className="text-sm font-bold text-[#1E3A8A] mb-4 flex items-center gap-2">
+                                <h3 className="text-sm font-bold text-[#B91C1C] mb-4 flex items-center gap-2">
                                     <Hash className="w-4 h-4" />
                                     Información General
                                 </h3>
                                 <div className="grid grid-cols-2 gap-4">
                                     <div>
                                         <p className="text-xs text-gray-500 mb-1">Mesa</p>
-                                        <p className="font-bold text-[#1E3A8A]">{actaSeleccionada.acta.codigo_mesa}</p>
+                                        <p className="font-bold text-[#B91C1C]">{actaSeleccionada.acta.codigo_mesa}</p>
                                     </div>
                                     <div>
                                         <p className="text-xs text-gray-500 mb-1">Recinto</p>
@@ -694,7 +694,7 @@ const HistorialActas = () => {
                                     )}
                                     <div>
                                         <p className="text-xs text-gray-500 mb-1">Votos Totales</p>
-                                        <p className="font-bold text-[#1E3A8A]">{actaSeleccionada.acta.votos_totales}</p>
+                                        <p className="font-bold text-[#B91C1C]">{actaSeleccionada.acta.votos_totales}</p>
                                     </div>
                                     <div>
                                         <p className="text-xs text-gray-500 mb-1">Estado</p>
@@ -706,7 +706,7 @@ const HistorialActas = () => {
                             {/* Imagen del Acta - CORREGIDA */}
                             {actaSeleccionada.acta.imagen_url && (
                                 <div className="mb-6">
-                                    <h3 className="text-sm font-bold text-[#1E3A8A] mb-4 flex items-center gap-2">
+                                    <h3 className="text-sm font-bold text-[#B91C1C] mb-4 flex items-center gap-2">
                                         <ImageIcon className="w-4 h-4" />
                                         Imagen del Acta
                                     </h3>
@@ -733,7 +733,7 @@ const HistorialActas = () => {
 
                             {/* Votos por Frente */}
                             <div className="mb-6">
-                                <h3 className="text-sm font-bold text-[#1E3A8A] mb-4 flex items-center gap-2">
+                                <h3 className="text-sm font-bold text-[#B91C1C] mb-4 flex items-center gap-2">
                                     <Award className="w-4 h-4" />
                                     Votos por Frente Político
                                 </h3>
@@ -745,10 +745,10 @@ const HistorialActas = () => {
                                                     <div className="flex items-center gap-3">
                                                         <div
                                                             className="w-12 h-12 rounded-xl shadow-md"
-                                                            style={{ backgroundColor: voto.color || '#1E3A8A' }}
+                                                            style={{ backgroundColor: voto.color || '#B91C1C' }}
                                                         />
                                                         <div>
-                                                            <p className="font-bold text-[#1E3A8A]">{voto.siglas}</p>
+                                                            <p className="font-bold text-[#B91C1C]">{voto.siglas}</p>
                                                             <p className="text-sm text-gray-600">{voto.nombre_frente}</p>
                                                             <p className="text-xs text-gray-500 mt-1">
                                                                 Cargo: <span className="font-semibold text-[#F59E0B]">{voto.tipo_cargo}</span>
@@ -785,11 +785,11 @@ const HistorialActas = () => {
                 </div>
             )}
 
-            {/* Modal de Edición con diseño NGP */}
+            {/* Modal de Edición con diseño UNIDOS */}
             {mostrarEdicion && actaSeleccionada && (
                 <div className="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 flex items-center justify-center p-4 animate-fadeIn">
                     <div className="bg-white rounded-2xl shadow-2xl w-full max-w-6xl max-h-[90vh] overflow-y-auto">
-                        <div className="sticky top-0 bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white z-10 px-6 py-4 rounded-t-2xl">
+                        <div className="sticky top-0 bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white z-10 px-6 py-4 rounded-t-2xl">
                             <div className="flex items-center justify-between">
                                 <div className="flex items-center gap-3">
                                     <div className="w-10 h-10 bg-white/10 rounded-xl flex items-center justify-center">
@@ -815,21 +815,21 @@ const HistorialActas = () => {
                         <div className="p-6">
                             {/* Votos Alcalde */}
                             <div className="mb-8">
-                                <h3 className="text-lg font-bold text-[#1E3A8A] mb-4 flex items-center gap-2">
+                                <h3 className="text-lg font-bold text-[#B91C1C] mb-4 flex items-center gap-2">
                                     <ShieldCheck className="w-5 h-5" />
                                     Votos Alcalde
                                 </h3>
                                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                                     {frentes.map((frente) => (
-                                        <div key={`alcalde-${frente.id_frente}`} className="bg-gray-50 rounded-xl p-4 border border-gray-200 hover:border-[#1E3A8A] transition">
+                                        <div key={`alcalde-${frente.id_frente}`} className="bg-gray-50 rounded-xl p-4 border border-gray-200 hover:border-[#B91C1C] transition">
                                             <div className="flex items-center justify-between gap-4">
                                                 <div className="flex items-center gap-3 flex-1">
                                                     <div
                                                         className="w-10 h-10 rounded-lg flex-shrink-0 shadow-md"
-                                                        style={{ backgroundColor: frente.color || '#1E3A8A' }}
+                                                        style={{ backgroundColor: frente.color || '#B91C1C' }}
                                                     />
                                                     <div className="flex-1 min-w-0">
-                                                        <p className="font-bold text-[#1E3A8A] truncate">{frente.siglas}</p>
+                                                        <p className="font-bold text-[#B91C1C] truncate">{frente.siglas}</p>
                                                         <p className="text-xs text-gray-600 truncate">{frente.nombre}</p>
                                                     </div>
                                                 </div>
@@ -841,7 +841,7 @@ const HistorialActas = () => {
                                                         const value = e.target.value.replace(/[^0-9]/g, '');
                                                         actualizarVoto('alcalde', frente.id_frente, value === '' ? 0 : parseInt(value));
                                                     }}
-                                                    className="w-20 text-center text-xl font-bold border border-gray-300 rounded-lg py-2 focus:border-[#1E3A8A] focus:ring-1 focus:ring-[#1E3A8A] focus:outline-none"
+                                                    className="w-20 text-center text-xl font-bold border border-gray-300 rounded-lg py-2 focus:border-[#B91C1C] focus:ring-1 focus:ring-[#B91C1C] focus:outline-none"
                                                     placeholder="0"
                                                 />
                                             </div>
@@ -863,7 +863,7 @@ const HistorialActas = () => {
                                                 <div className="flex items-center gap-3 flex-1">
                                                     <div
                                                         className="w-10 h-10 rounded-lg flex-shrink-0 shadow-md"
-                                                        style={{ backgroundColor: frente.color || '#1E3A8A' }}
+                                                        style={{ backgroundColor: frente.color || '#B91C1C' }}
                                                     />
                                                     <div className="flex-1 min-w-0">
                                                         <p className="font-bold text-[#F59E0B] truncate">{frente.siglas}</p>
@@ -927,14 +927,14 @@ const HistorialActas = () => {
 
                             {/* Observaciones */}
                             <div className="mb-8">
-                                <label className="block text-sm font-bold text-[#1E3A8A] mb-3">
+                                <label className="block text-sm font-bold text-[#B91C1C] mb-3">
                                     Observaciones
                                 </label>
                                 <textarea
                                     value={observaciones}
                                     onChange={(e) => setObservaciones(e.target.value)}
                                     rows={3}
-                                    className="w-full border-2 border-gray-200 rounded-xl p-4 focus:border-[#1E3A8A] focus:outline-none transition"
+                                    className="w-full border-2 border-gray-200 rounded-xl p-4 focus:border-[#B91C1C] focus:outline-none transition"
                                     placeholder="Observaciones adicionales sobre esta acta..."
                                 />
                             </div>
@@ -944,7 +944,7 @@ const HistorialActas = () => {
                                 <button
                                     onClick={guardarEdicion}
                                     disabled={guardando}
-                                    className="flex-1 flex items-center justify-center gap-3 px-8 py-4 bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white rounded-xl transition font-bold text-lg hover:from-[#152a63] hover:to-[#0f1f4a] disabled:opacity-50 disabled:cursor-not-allowed"
+                                    className="flex-1 flex items-center justify-center gap-3 px-8 py-4 bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white rounded-xl transition font-bold text-lg hover:from-[#7F1D1D] hover:to-[#450A0A] disabled:opacity-50 disabled:cursor-not-allowed"
                                 >
                                     {guardando ? (
                                         <>

@@ -47,7 +47,7 @@ const VotoCard = memo(({ frente, tipo, onVotoChange }) => (
         const cleaned = e.target.value.replace(/[^0-9]/g, '');
         onVotoChange(tipo, frente.id_frente, cleaned);
       }}
-      className="w-full text-center text-lg sm:text-2xl font-bold border border-gray-300 rounded-lg py-2 sm:py-3 focus:border-[#1E3A8A] focus:ring-2 focus:ring-[#1E3A8A] focus:outline-none"
+      className="w-full text-center text-lg sm:text-2xl font-bold border border-gray-300 rounded-lg py-2 sm:py-3 focus:border-[#B91C1C] focus:ring-2 focus:ring-[#B91C1C] focus:outline-none"
       placeholder="0"
     />
   </div>
@@ -469,7 +469,7 @@ const Transcripcion = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100">
       {/* Header */}
-      <div className="bg-gradient-to-r from-[#1E3A8A] to-[#152a63] border-b border-gray-200 sticky top-0 z-10 shadow-md">
+      <div className="bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] border-b border-gray-200 sticky top-0 z-10 shadow-md">
         <div className="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 sm:gap-4 py-3 sm:py-4 sm:h-20">
             <div className="flex items-center gap-2 sm:gap-4 min-w-0">
@@ -497,7 +497,7 @@ const Transcripcion = () => {
       {/* Contenido principal */}
       <div className="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto py-6 sm:py-12">
         <div className="bg-gradient-to-br from-white to-gray-50 rounded-xl sm:rounded-2xl border border-gray-200 p-6 sm:p-12 text-center shadow-sm">
-          <div className="w-16 h-16 sm:w-20 sm:h-20 bg-gradient-to-br from-[#1E3A8A] to-[#152a63] rounded-full flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-lg">
+          <div className="w-16 h-16 sm:w-20 sm:h-20 bg-gradient-to-br from-[#B91C1C] to-[#7F1D1D] rounded-full flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-lg">
             <ClipboardCheck className="w-8 h-8 sm:w-10 sm:h-10 text-white" />
           </div>
           <h2 className="text-lg sm:text-2xl font-bold text-gray-900 mb-2 sm:mb-3">Sistema de Transcripción de Actas</h2>
@@ -506,8 +506,8 @@ const Transcripcion = () => {
           </p>
           <div className="flex flex-wrap justify-center gap-4 sm:gap-8">
             {[
-              { icon: MapPin, label: 'Paso 1', name: 'Distrito', color: 'bg-[#1E3A8A]', text: 'text-[#1E3A8A]' },
-              { icon: Layers, label: 'Paso 2', name: 'Zona', color: 'bg-purple-500', text: 'text-purple-500' },
+              { icon: MapPin, label: 'Paso 1', name: 'Distrito', color: 'bg-[#B91C1C]', text: 'text-[#B91C1C]' },
+              { icon: Layers, label: 'Paso 2', name: 'Zona', color: 'bg-[#DC2626]', text: 'text-[#DC2626]' },
               { icon: Building2, label: 'Paso 3', name: 'Recinto', color: 'bg-[#F59E0B]', text: 'text-[#F59E0B]' },
               { icon: Grid3x3, label: 'Paso 4', name: 'Mesa', color: 'bg-[#10B981]', text: 'text-[#10B981]' },
               { icon: Vote, label: 'Paso 5', name: 'Votos', color: 'bg-red-500', text: 'text-red-500' }
@@ -537,7 +537,7 @@ const Transcripcion = () => {
         <div className="fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-3 sm:p-4 overflow-y-auto">
           <div className="bg-white rounded-lg sm:rounded-xl shadow-2xl w-full max-w-sm sm:max-w-2xl md:max-w-4xl my-4">
             {/* Header del Modal */}
-            <div className="sticky top-0 bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white z-10 px-4 sm:px-6 py-3 sm:py-4 rounded-t-lg sm:rounded-t-xl">
+            <div className="sticky top-0 bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white z-10 px-4 sm:px-6 py-3 sm:py-4 rounded-t-lg sm:rounded-t-xl">
               <div className="flex items-center justify-between mb-3 sm:mb-4">
                 <h2 className="text-base sm:text-lg font-bold truncate">Registro de Acta Electoral</h2>
                 <button
@@ -610,13 +610,13 @@ const Transcripcion = () => {
                       value={buscarDistrito}
                       onChange={(e) => setBuscarDistrito(e.target.value)}
                       placeholder="Buscar distrito..."
-                      className="w-full pl-9 pr-4 py-2.5 border border-gray-200 rounded-xl text-sm focus:border-[#1E3A8A] focus:ring-1 focus:ring-[#1E3A8A] focus:outline-none"
+                      className="w-full pl-9 pr-4 py-2.5 border border-gray-200 rounded-xl text-sm focus:border-[#B91C1C] focus:ring-1 focus:ring-[#B91C1C] focus:outline-none"
                     />
                   </div>
 
                   {loading.distritos ? (
                     <div className="flex items-center justify-center py-12">
-                      <div className="w-8 h-8 border-4 border-[#1E3A8A] border-t-transparent rounded-full animate-spin"></div>
+                      <div className="w-8 h-8 border-4 border-[#B91C1C] border-t-transparent rounded-full animate-spin"></div>
                     </div>
                   ) : distritos.length === 0 ? (
                     <div className="text-center py-12 bg-gray-50 rounded-xl">
@@ -638,16 +638,16 @@ const Transcripcion = () => {
                             <button
                               key={distrito.id_geografico}
                               onClick={() => handleSelectDistrito(distrito)}
-                              className="p-4 border border-gray-200 rounded-xl hover:border-[#1E3A8A] hover:bg-[#1E3A8A] hover:bg-opacity-5 transition-all text-left group"
+                              className="p-4 border border-gray-200 rounded-xl hover:border-[#B91C1C] hover:bg-[#B91C1C] hover:bg-opacity-5 transition-all text-left group"
                             >
                               <div className="flex items-center justify-between">
                                 <div>
-                                  <p className="font-semibold text-gray-900 group-hover:text-[#1E3A8A]">
+                                  <p className="font-semibold text-gray-900 group-hover:text-[#B91C1C]">
                                     {distrito.nombre}
                                   </p>
                                   <p className="text-xs text-gray-500 mt-0.5">{distrito.tipo}</p>
                                 </div>
-                                <ChevronRight className="w-5 h-5 text-gray-400 group-hover:text-[#1E3A8A]" />
+                                <ChevronRight className="w-5 h-5 text-gray-400 group-hover:text-[#B91C1C]" />
                               </div>
                             </button>
                           ))}
@@ -663,7 +663,7 @@ const Transcripcion = () => {
                 <div>
                   <button
                     onClick={() => setCurrentStep(1)}
-                    className="flex items-center gap-2 text-[#1E3A8A] hover:text-[#152a63] font-medium text-sm mb-4"
+                    className="flex items-center gap-2 text-[#B91C1C] hover:text-[#7F1D1D] font-medium text-sm mb-4"
                   >
                     <ChevronLeft className="w-4 h-4" />
                     Volver
@@ -671,7 +671,7 @@ const Transcripcion = () => {
 
                   <h3 className="text-lg font-semibold text-gray-900 mb-2">Selecciona la Zona</h3>
                   <p className="text-sm text-gray-500 mb-4">
-                    Distrito: <span className="font-medium text-[#1E3A8A]">{selectedDistrito?.nombre}</span>
+                    Distrito: <span className="font-medium text-[#B91C1C]">{selectedDistrito?.nombre}</span>
                   </p>
 
                   {/* Buscador */}
@@ -682,13 +682,13 @@ const Transcripcion = () => {
                       value={buscarZona}
                       onChange={(e) => setBuscarZona(e.target.value)}
                       placeholder="Buscar zona..."
-                      className="w-full pl-9 pr-4 py-2.5 border border-gray-200 rounded-xl text-sm focus:border-purple-500 focus:ring-1 focus:ring-purple-500 focus:outline-none"
+                      className="w-full pl-9 pr-4 py-2.5 border border-gray-200 rounded-xl text-sm focus:border-red-500 focus:ring-1 focus:ring-red-500 focus:outline-none"
                     />
                   </div>
 
                   {loading.zonas ? (
                     <div className="flex items-center justify-center py-12">
-                      <div className="w-8 h-8 border-4 border-purple-500 border-t-transparent rounded-full animate-spin"></div>
+                      <div className="w-8 h-8 border-4 border-red-500 border-t-transparent rounded-full animate-spin"></div>
                     </div>
                   ) : zonas.length === 0 ? (
                     <div className="text-center py-12 bg-gray-50 rounded-xl">
@@ -710,16 +710,16 @@ const Transcripcion = () => {
                             <button
                               key={zona.id_geografico}
                               onClick={() => handleSelectZona(zona)}
-                              className="p-4 border border-gray-200 rounded-xl hover:border-purple-500 hover:bg-purple-50 transition-all text-left group"
+                              className="p-4 border border-gray-200 rounded-xl hover:border-red-500 hover:bg-red-50 transition-all text-left group"
                             >
                               <div className="flex items-center justify-between">
                                 <div>
-                                  <p className="font-semibold text-gray-900 group-hover:text-purple-600">
+                                  <p className="font-semibold text-gray-900 group-hover:text-red-600">
                                     {zona.nombre}
                                   </p>
                                   <p className="text-xs text-gray-500 mt-0.5">{zona.tipo}</p>
                                 </div>
-                                <ChevronRight className="w-5 h-5 text-gray-400 group-hover:text-purple-500" />
+                                <ChevronRight className="w-5 h-5 text-gray-400 group-hover:text-red-500" />
                               </div>
                             </button>
                           ))}
@@ -735,7 +735,7 @@ const Transcripcion = () => {
                 <div>
                   <button
                     onClick={() => setCurrentStep(2)}
-                    className="flex items-center gap-2 text-[#1E3A8A] hover:text-[#152a63] font-medium text-sm mb-4"
+                    className="flex items-center gap-2 text-[#B91C1C] hover:text-[#7F1D1D] font-medium text-sm mb-4"
                   >
                     <ChevronLeft className="w-4 h-4" />
                     Volver
@@ -743,7 +743,7 @@ const Transcripcion = () => {
 
                   <h3 className="text-lg font-semibold text-gray-900 mb-2">Selecciona el Recinto</h3>
                   <p className="text-sm text-gray-500 mb-4">
-                    Zona: <span className="font-medium text-purple-600">{selectedZona?.nombre}</span>
+                    Zona: <span className="font-medium text-red-600">{selectedZona?.nombre}</span>
                   </p>
 
                   {/* Buscador */}
@@ -760,7 +760,7 @@ const Transcripcion = () => {
 
                   {loading.recintos ? (
                     <div className="flex items-center justify-center py-12">
-                      <div className="w-8 h-8 border-4 border-[#1E3A8A] border-t-transparent rounded-full animate-spin"></div>
+                      <div className="w-8 h-8 border-4 border-[#B91C1C] border-t-transparent rounded-full animate-spin"></div>
                     </div>
                   ) : recintos.length === 0 ? (
                     <div className="text-center py-12 bg-gray-50 rounded-xl">
@@ -809,7 +809,7 @@ const Transcripcion = () => {
                 <div>
                   <button
                     onClick={() => setCurrentStep(3)}
-                    className="flex items-center gap-2 text-[#1E3A8A] hover:text-[#152a63] font-medium text-sm mb-4"
+                    className="flex items-center gap-2 text-[#B91C1C] hover:text-[#7F1D1D] font-medium text-sm mb-4"
                   >
                     <ChevronLeft className="w-4 h-4" />
                     Volver
@@ -834,7 +834,7 @@ const Transcripcion = () => {
 
                   {loading.mesas ? (
                     <div className="flex items-center justify-center py-12">
-                      <div className="w-8 h-8 border-4 border-[#1E3A8A] border-t-transparent rounded-full animate-spin"></div>
+                      <div className="w-8 h-8 border-4 border-[#B91C1C] border-t-transparent rounded-full animate-spin"></div>
                     </div>
                   ) : mesas.length === 0 ? (
                     <div className="text-center py-12 bg-gray-50 rounded-xl">
@@ -884,13 +884,13 @@ const Transcripcion = () => {
                 <div>
                   <button
                     onClick={() => setCurrentStep(4)}
-                    className="flex items-center gap-2 text-[#1E3A8A] hover:text-[#152a63] font-medium text-sm mb-4"
+                    className="flex items-center gap-2 text-[#B91C1C] hover:text-[#7F1D1D] font-medium text-sm mb-4"
                   >
                     <ChevronLeft className="w-4 h-4" />
                     Volver
                   </button>
 
-                  <div className="bg-gradient-to-r from-[#1E3A8A] to-[#152a63] rounded-xl p-4 mb-6 text-white">
+                  <div className="bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] rounded-xl p-4 mb-6 text-white">
                     <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-sm">
                       <div>
                         <p className="text-white/70 text-xs font-medium mb-1">Distrito</p>
@@ -914,7 +914,7 @@ const Transcripcion = () => {
                   {/* Votos Alcalde */}
                   <div className="mb-6">
                     <div className="flex items-center gap-2 mb-3">
-                      <div className="w-1 h-6 bg-[#1E3A8A] rounded"></div>
+                      <div className="w-1 h-6 bg-[#B91C1C] rounded"></div>
                       <h3 className="font-semibold text-gray-900">Votos para Alcalde</h3>
                       <span className="text-xs text-gray-500 ml-auto">Total: {totalVotosAlcalde}</span>
                     </div>
@@ -984,7 +984,7 @@ const Transcripcion = () => {
                     <textarea
                       value={observaciones}
                       onChange={(e) => setObservaciones(e.target.value)}
-                      className="w-full px-3 py-2 border border-gray-200 rounded-lg text-sm focus:border-[#1E3A8A] focus:ring-1 focus:ring-[#1E3A8A] focus:outline-none"
+                      className="w-full px-3 py-2 border border-gray-200 rounded-lg text-sm focus:border-[#B91C1C] focus:ring-1 focus:ring-[#B91C1C] focus:outline-none"
                       rows="2"
                       placeholder="Observaciones adicionales..."
                     />
@@ -994,13 +994,13 @@ const Transcripcion = () => {
                   <div className="mb-6">
                     <label className="block text-xs font-medium text-gray-700 mb-2">
                       <div className="flex items-center gap-2">
-                        <Camera className="w-4 h-4 text-[#1E3A8A]" />
+                        <Camera className="w-4 h-4 text-[#B91C1C]" />
                         Imagen del Acta
                       </div>
                     </label>
 
                     {!previewImagen ? (
-                      <label className="flex flex-col items-center justify-center w-full h-32 border-2 border-dashed border-gray-300 rounded-lg cursor-pointer hover:border-[#1E3A8A] hover:bg-[#1E3A8A] hover:bg-opacity-5 transition">
+                      <label className="flex flex-col items-center justify-center w-full h-32 border-2 border-dashed border-gray-300 rounded-lg cursor-pointer hover:border-[#B91C1C] hover:bg-[#B91C1C] hover:bg-opacity-5 transition">
                         <div className="flex flex-col items-center">
                           <Upload className="w-6 h-6 mb-1 text-gray-400" />
                           <p className="text-xs text-gray-600">Click para subir</p>
@@ -1037,7 +1037,7 @@ const Transcripcion = () => {
                   </div>
 
                   {/* Total y Botón */}
-                  <div className="bg-gradient-to-r from-[#1E3A8A] to-[#152a63] rounded-xl p-4 text-white mb-4">
+                  <div className="bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] rounded-xl p-4 text-white mb-4">
                     <div className="flex items-center justify-between">
                       <span className="text-sm font-medium opacity-90">Total de Votos</span>
                       <span className="text-2xl font-bold">{totalGeneral}</span>
@@ -1081,19 +1081,19 @@ const Transcripcion = () => {
                 ? 'bg-green-50 border border-green-200'
                 : toastType === 'error'
                 ? 'bg-red-50 border border-red-200'
-                : 'bg-blue-50 border border-blue-200'
+                : 'bg-red-50 border border-red-200'
             }`}
           >
             {toastType === 'success' && <CheckCircle className="w-5 h-5 text-green-600" />}
             {toastType === 'error' && <AlertCircle className="w-5 h-5 text-red-600" />}
-            {toastType === 'info' && <AlertCircle className="w-5 h-5 text-blue-600" />}
+            {toastType === 'info' && <AlertCircle className="w-5 h-5 text-red-500" />}
             <p
               className={`text-sm ${
                 toastType === 'success'
                   ? 'text-green-700'
                   : toastType === 'error'
                   ? 'text-red-700'
-                  : 'text-blue-700'
+                  : 'text-red-700'
               }`}
             >
               {toastMsg}

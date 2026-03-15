@@ -181,7 +181,7 @@ const MiMesa = () => {
     if (loading) {
         return (
             <div className="p-8 flex items-center justify-center min-h-screen">
-                <Loader className="w-8 h-8 animate-spin text-[#1E3A8A]" />
+                <Loader className="w-8 h-8 animate-spin text-[#B91C1C]" />
             </div>
         );
     }
@@ -203,7 +203,7 @@ const MiMesa = () => {
     return (
         <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100">
             {/* Header */}
-            <div className="bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white shadow-lg sticky top-0 z-10">
+            <div className="bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white shadow-lg sticky top-0 z-10">
                 <div className="max-w-7xl mx-auto px-8 py-6">
                     <div className="flex items-center justify-between">
                         <div>
@@ -227,9 +227,9 @@ const MiMesa = () => {
                     <div className="bg-white rounded-xl shadow-sm border border-gray-200 p-6 mb-8">
                         <h2 className="text-xl font-bold text-gray-900 mb-4">Información de tu Mesa</h2>
                         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                            <div className="bg-gradient-to-br from-[#1E3A8A]/10 to-[#1E3A8A]/5 p-4 rounded-lg">
+                            <div className="bg-gradient-to-br from-[#B91C1C]/10 to-[#B91C1C]/5 p-4 rounded-lg">
                                 <p className="text-sm text-gray-600 font-medium">Mesa</p>
-                                <p className="text-2xl font-bold text-[#1E3A8A]">{mesaSeleccionada.numero_mesa}</p>
+                                <p className="text-2xl font-bold text-[#B91C1C]">{mesaSeleccionada.numero_mesa}</p>
                             </div>
                             <div className="bg-gradient-to-br from-[#10B981]/10 to-[#10B981]/5 p-4 rounded-lg">
                                 <p className="text-sm text-gray-600 font-medium">Recinto</p>
@@ -247,7 +247,7 @@ const MiMesa = () => {
                     {/* Mesas Listado */}
                     <div className="lg:col-span-1">
                         <div className="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
-                            <div className="px-6 py-4 bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white">
+                            <div className="px-6 py-4 bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white">
                                 <h3 className="font-bold flex items-center gap-2">
                                     Mis Mesas ({misMesas.length})
                                 </h3>
@@ -268,7 +268,7 @@ const MiMesa = () => {
                                                 key={mesa.id_mesa}
                                                 onClick={() => setMesaSeleccionada(mesa)}
                                                 className={`w-full p-4 text-left transition hover:bg-gray-50 ${
-                                                    isSelected ? 'bg-[#1E3A8A]/5 border-l-4 border-[#1E3A8A]' : ''
+                                                    isSelected ? 'bg-[#B91C1C]/5 border-l-4 border-[#B91C1C]' : ''
                                                 }`}
                                             >
                                                 <div className="font-semibold text-gray-900">Mesa {mesa.numero_mesa}</div>
@@ -333,7 +333,7 @@ const MiMesa = () => {
                                                     const cleaned = e.target.value.replace(/[^0-9]/g, '');
                                                     updateVotos('alcalde', frente.id_frente, cleaned);
                                                 }}
-                                                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#1E3A8A] focus:border-transparent text-center font-bold"
+                                                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#B91C1C] focus:border-transparent text-center font-bold"
                                                 placeholder="0"
                                             />
                                         </div>
@@ -367,7 +367,7 @@ const MiMesa = () => {
                                                     const cleaned = e.target.value.replace(/[^0-9]/g, '');
                                                     updateVotos('concejal', frente.id_frente, cleaned);
                                                 }}
-                                                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#1E3A8A] focus:border-transparent text-center font-bold"
+                                                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#B91C1C] focus:border-transparent text-center font-bold"
                                                 placeholder="0"
                                             />
                                         </div>
@@ -386,7 +386,7 @@ const MiMesa = () => {
                                         value={votosNulos}
                                         onChange={(e) => setVotosNulos(e.target.value)}
                                         min="0"
-                                        className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#1E3A8A] focus:border-transparent"
+                                        className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#B91C1C] focus:border-transparent"
                                         placeholder="0"
                                     />
                                 </div>
@@ -399,7 +399,7 @@ const MiMesa = () => {
                                         value={votosBlancos}
                                         onChange={(e) => setVotosBlancos(e.target.value)}
                                         min="0"
-                                        className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#1E3A8A] focus:border-transparent"
+                                        className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#B91C1C] focus:border-transparent"
                                         placeholder="0"
                                     />
                                 </div>
@@ -413,7 +413,7 @@ const MiMesa = () => {
                                 <textarea
                                     value={observaciones}
                                     onChange={(e) => setObservaciones(e.target.value)}
-                                    className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#1E3A8A] focus:border-transparent"
+                                    className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#B91C1C] focus:border-transparent"
                                     placeholder="Notas adicionales..."
                                     rows="4"
                                 />
@@ -428,7 +428,7 @@ const MiMesa = () => {
                                     type="file"
                                     accept="image/jpeg,image/png,application/pdf"
                                     onChange={(e) => setImagenActa(e.target.files?.[0] || null)}
-                                    className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#1E3A8A] focus:border-transparent"
+                                    className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#B91C1C] focus:border-transparent"
                                 />
                                 {imagenActa && (
                                     <p className="text-sm text-[#10B981] mt-2">
@@ -438,14 +438,14 @@ const MiMesa = () => {
                             </div>
 
                             {/* Resumen */}
-                            <div className="bg-gradient-to-r from-[#1E3A8A]/5 to-[#10B981]/5 p-4 rounded-lg border border-[#1E3A8A]/20">
+                            <div className="bg-gradient-to-r from-[#B91C1C]/5 to-[#10B981]/5 p-4 rounded-lg border border-[#B91C1C]/20">
                                 <p className="text-sm text-gray-600 mb-2">
                                     <span className="font-semibold">Total Alcalde:</span> {totalVotosAlcalde} | 
                                     <span className="font-semibold ml-2">Total Concejal:</span> {totalVotosConcejal} | 
                                     <span className="font-semibold ml-2">Nulos:</span> {toInt(votosNulos)} | 
                                     <span className="font-semibold ml-2">Blancos:</span> {toInt(votosBlancos)}
                                 </p>
-                                <p className="text-lg font-bold text-[#1E3A8A]">Total General: {totalGeneral}</p>
+                                <p className="text-lg font-bold text-[#B91C1C]">Total General: {totalGeneral}</p>
                             </div>
 
                             <div className="flex gap-3 pt-4">
@@ -471,7 +471,7 @@ const MiMesa = () => {
                         {/* Historial de Actas */}
                         {mesaSeleccionada && (
                             <div className="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
-                                <div className="px-6 py-4 bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white">
+                                <div className="px-6 py-4 bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white">
                                     <h2 className="text-lg font-bold">Actas de Mesa {mesaSeleccionada.numero_mesa}</h2>
                                 </div>
 
@@ -499,7 +499,7 @@ const MiMesa = () => {
                                             <td className="px-6 py-4 text-sm text-gray-900">
                                                 {new Date(acta.fecha_registro).toLocaleDateString()}
                                             </td>
-                                            <td className="px-6 py-4 text-sm font-semibold text-[#1E3A8A]">
+                                            <td className="px-6 py-4 text-sm font-semibold text-[#B91C1C]">
                                                 {acta.votos_validos || 0}
                                             </td>
                                             <td className="px-6 py-4 text-sm text-gray-600">

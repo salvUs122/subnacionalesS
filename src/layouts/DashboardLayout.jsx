@@ -43,7 +43,10 @@ const DashboardLayout = () => {
           >
             <Menu size={24} className="text-gray-700" />
           </button>
-          <h1 className="text-lg font-bold text-gray-900">S.E 2026</h1>
+          <div className="flex items-center gap-2">
+            <img src="/Logo.png" alt="UNIDOS" className="h-8 w-auto object-contain" />
+            <h1 className="text-lg font-bold text-red-700">2026</h1>
+          </div>
           <div className="w-10"></div>
         </div>
         

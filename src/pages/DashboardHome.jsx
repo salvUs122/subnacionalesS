@@ -73,8 +73,8 @@ const DashboardHome = () => {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100">
-      {/* Header con gradiente NGP */}
-      <div className="bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white shadow-lg sticky top-0 z-10">
+      {/* Header con gradiente UNIDOS */}
+      <div className="bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white shadow-lg sticky top-0 z-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 py-2 sm:py-3 md:py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2 sm:gap-3 md:gap-4">
@@ -107,7 +107,7 @@ const DashboardHome = () => {
           <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4 sm:gap-0">
             <div>
               <div className="flex items-center gap-2 sm:gap-3 mb-2">
-                <div className="w-1.5 h-6 sm:h-8 bg-gradient-to-b from-[#1E3A8A] to-[#F59E0B] rounded-full"></div>
+                <div className="w-1.5 h-6 sm:h-8 bg-gradient-to-b from-[#B91C1C] to-[#F59E0B] rounded-full"></div>
                 <h1 className="text-xl sm:text-2xl md:text-3xl font-black text-gray-900">
                   {isAdmin && 'Panel de Administración'}
                   {isOperador && 'Panel de Operador'}
@@ -125,14 +125,14 @@ const DashboardHome = () => {
             {isAdmin && (
               <button
                 onClick={() => navigate('/dashboard/usuarios')}
-                className="flex items-center gap-2 bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white px-6 py-3 rounded-xl font-semibold hover:from-[#152a63] hover:to-[#0f1f4a] transition-all shadow-lg hover:shadow-xl"
+                className="flex items-center gap-2 bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white px-6 py-3 rounded-xl font-semibold hover:from-[#7F1D1D] hover:to-[#450A0A] transition-all shadow-lg hover:shadow-xl"
               >
                 <Users className="w-5 h-5" />
                 Gestión de Usuarios
               </button>
             )}
           </div>
-          <div className="w-32 h-1 bg-gradient-to-r from-[#1E3A8A] to-[#F59E0B] rounded-full mt-4 ml-4"></div>
+          <div className="w-32 h-1 bg-gradient-to-r from-[#B91C1C] to-[#F59E0B] rounded-full mt-4 ml-4"></div>
         </div>
 
         {/* ============================================
@@ -148,12 +148,12 @@ const DashboardHome = () => {
                   <div>
                     <div className="flex items-center gap-2 mb-1">
                       <Zap className="w-5 h-5 text-[#F59E0B]" />
-                      <h2 className="text-lg font-bold text-[#1E3A8A]">Accesos Rápidos</h2>
+                      <h2 className="text-lg font-bold text-[#B91C1C]">Accesos Rápidos</h2>
                     </div>
                     <p className="text-sm text-gray-500 ml-7">Módulos disponibles del sistema</p>
                   </div>
-                  <div className="bg-[#1E3A8A] bg-opacity-10 px-3 py-1.5 rounded-lg">
-                    <Activity size={16} className="text-[#1E3A8A]" />
+                  <div className="bg-[#B91C1C] bg-opacity-10 px-3 py-1.5 rounded-lg">
+                    <Activity size={16} className="text-[#B91C1C]" />
                   </div>
                 </div>
 
@@ -162,7 +162,7 @@ const DashboardHome = () => {
                     icon={<Users className="w-6 h-6" />}
                     title="Usuarios"
                     subtitle="Gestionar cuentas"
-                    bgColor="bg-[#1E3A8A]"
+                    bgColor="bg-[#B91C1C]"
                     iconColor="text-white"
                     onClick={() => navigate('/dashboard/usuarios')}
                   />
@@ -189,7 +189,7 @@ const DashboardHome = () => {
                     icon={<Flag className="w-6 h-6" />}
                     title="Frentes"
                     subtitle="Frentes políticos"
-                    bgColor="bg-[#1E3A8A]"
+                    bgColor="bg-[#B91C1C]"
                     iconColor="text-white"
                     onClick={() => navigate('/dashboard/partidos')}
                   />
@@ -218,7 +218,7 @@ const DashboardHome = () => {
                     icon={<History className="w-6 h-6" />}
                     title="Historial"
                     subtitle="Historial de actas"
-                    bgColor="bg-[#1E3A8A]"
+                    bgColor="bg-[#B91C1C]"
                     iconColor="text-white"
                     onClick={() => navigate('/dashboard/historial')}
                   />
@@ -228,10 +228,10 @@ const DashboardHome = () => {
                 <div className="mt-6 pt-4 border-t border-gray-200">
                   <div className="flex items-center justify-between mb-2">
                     <span className="text-xs font-semibold text-gray-600">Módulos activos</span>
-                    <span className="text-xs font-bold text-[#1E3A8A]">7/7 disponibles</span>
+                    <span className="text-xs font-bold text-[#B91C1C]">7/7 disponibles</span>
                   </div>
                   <div className="w-full h-2 bg-gray-200 rounded-full overflow-hidden">
-                    <div className="h-full bg-gradient-to-r from-[#1E3A8A] to-[#F59E0B] rounded-full" style={{ width: '100%' }}></div>
+                    <div className="h-full bg-gradient-to-r from-[#B91C1C] to-[#F59E0B] rounded-full" style={{ width: '100%' }}></div>
                   </div>
                 </div>
               </div>
@@ -242,7 +242,7 @@ const DashboardHome = () => {
                   <div>
                     <div className="flex items-center gap-2 mb-1">
                       <Star className="w-5 h-5 text-[#F59E0B]" fill="#F59E0B" />
-                      <h2 className="text-lg font-bold text-[#1E3A8A]">Sistema</h2>
+                      <h2 className="text-lg font-bold text-[#B91C1C]">Sistema</h2>
                     </div>
                     <p className="text-sm text-gray-500 ml-7">Estado actual</p>
                   </div>
@@ -277,7 +277,7 @@ const DashboardHome = () => {
                 <div className="space-y-3">
                   <button
                     onClick={() => navigate('/dashboard/geografia')}
-                    className="w-full flex items-center justify-between bg-[#1E3A8A] hover:bg-[#152a63] text-white px-4 py-3 rounded-xl transition group"
+                    className="w-full flex items-center justify-between bg-[#B91C1C] hover:bg-[#7F1D1D] text-white px-4 py-3 rounded-xl transition group"
                   >
                     <div className="flex items-center gap-3">
                       <MapPin className="w-5 h-5" />
@@ -327,7 +327,7 @@ const DashboardHome = () => {
                 <div>
                   <div className="flex items-center gap-2 mb-1">
                     <FileText className="w-5 h-5 text-[#10B981]" />
-                    <h2 className="text-lg font-bold text-[#1E3A8A]">Funciones Disponibles</h2>
+                    <h2 className="text-lg font-bold text-[#B91C1C]">Funciones Disponibles</h2>
                   </div>
                   <p className="text-sm text-gray-500 ml-7">Módulos según tu rol</p>
                 </div>
@@ -347,7 +347,7 @@ const DashboardHome = () => {
                   icon={<BarChart3 className="w-6 h-6" />}
                   title="Ver Resultados"
                   subtitle="Consultar resultados en vivo"
-                  bgColor="bg-[#1E3A8A]"
+                  bgColor="bg-[#B91C1C]"
                   iconColor="text-white"
                   onClick={() => navigate('/dashboard/resultados')}
                 />
@@ -365,7 +365,7 @@ const DashboardHome = () => {
 
             <div className="bg-white rounded-2xl shadow-lg border border-gray-200 p-6">
               <div className="flex items-center justify-between mb-4">
-                <h2 className="text-lg font-bold text-[#1E3A8A]">Información</h2>
+                <h2 className="text-lg font-bold text-[#B91C1C]">Información</h2>
               </div>
 
               <div className="space-y-4">
@@ -405,7 +405,7 @@ const DashboardHome = () => {
                 <div>
                   <div className="flex items-center gap-2 mb-1">
                     <Vote className="w-5 h-5 text-[#F59E0B]" />
-                    <h2 className="text-lg font-bold text-[#1E3A8A]">Gestión de Mi Mesa</h2>
+                    <h2 className="text-lg font-bold text-[#B91C1C]">Gestión de Mi Mesa</h2>
                   </div>
                   <p className="text-sm text-gray-500 ml-7">Acciones disponibles</p>
                 </div>
@@ -434,7 +434,7 @@ const DashboardHome = () => {
                   icon={<History className="w-6 h-6" />}
                   title="Historial de Actas"
                   subtitle="Ver actas de mi mesa"
-                  bgColor="bg-[#1E3A8A]"
+                  bgColor="bg-[#B91C1C]"
                   iconColor="text-white"
                   onClick={() => navigate('/dashboard/historial')}
                 />
@@ -443,7 +443,7 @@ const DashboardHome = () => {
 
             <div className="bg-white rounded-2xl shadow-lg border border-gray-200 p-6">
               <div className="flex items-center justify-between mb-4">
-                <h2 className="text-lg font-bold text-[#1E3A8A]">Mi Asignación</h2>
+                <h2 className="text-lg font-bold text-[#B91C1C]">Mi Asignación</h2>
               </div>
 
               <div className="space-y-4">
@@ -483,7 +483,7 @@ const DashboardHome = () => {
                 <div>
                   <div className="flex items-center gap-2 mb-1">
                     <Grid3x3 className="w-5 h-5 text-[#10B981]" />
-                    <h2 className="text-lg font-bold text-[#1E3A8A]">Gestión de Mi Recinto</h2>
+                    <h2 className="text-lg font-bold text-[#B91C1C]">Gestión de Mi Recinto</h2>
                   </div>
                   <p className="text-sm text-gray-500 ml-7">Controla todas las mesas de tu recinto</p>
                 </div>
@@ -503,7 +503,7 @@ const DashboardHome = () => {
                   icon={<BarChart3 className="w-6 h-6" />}
                   title="Ver Votos de Mi Recinto"
                   subtitle="Consultar votos de todas mis mesas"
-                  bgColor="bg-[#1E3A8A]"
+                  bgColor="bg-[#B91C1C]"
                   iconColor="text-white"
                   onClick={() => navigate('/dashboard/resultados')}
                 />
@@ -521,7 +521,7 @@ const DashboardHome = () => {
                   icon={<History className="w-6 h-6" />}
                   title="Historial de Actas"
                   subtitle="Ver actas de mi recinto"
-                  bgColor="bg-[#1E3A8A]"
+                  bgColor="bg-[#B91C1C]"
                   iconColor="text-white"
                   onClick={() => navigate('/dashboard/historial')}
                 />
@@ -530,7 +530,7 @@ const DashboardHome = () => {
 
             <div className="bg-white rounded-2xl shadow-lg border border-gray-200 p-6">
               <div className="flex items-center justify-between mb-4">
-                <h2 className="text-lg font-bold text-[#1E3A8A]">Mi Recinto</h2>
+                <h2 className="text-lg font-bold text-[#B91C1C]">Mi Recinto</h2>
               </div>
 
               <div className="space-y-4">
@@ -564,7 +564,7 @@ const DashboardHome = () => {
         <div className="bg-white rounded-2xl shadow-lg border border-gray-200 p-6">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-4">
-              <div className="w-12 h-12 bg-gradient-to-br from-[#1E3A8A] to-[#152a63] rounded-xl flex items-center justify-center">
+              <div className="w-12 h-12 bg-gradient-to-br from-[#B91C1C] to-[#7F1D1D] rounded-xl flex items-center justify-center">
                 <Activity className="w-6 h-6 text-white" />
               </div>
               <div>
@@ -596,7 +596,7 @@ const DashboardHome = () => {
 const QuickAccessButton = ({ icon, title, subtitle, bgColor, iconColor, onClick }) => (
   <button
     onClick={onClick}
-    className="flex items-start gap-3 p-4 rounded-xl border-2 border-gray-200 hover:border-transparent hover:shadow-xl transition-all group bg-white hover:bg-gradient-to-br hover:from-[#1E3A8A] hover:to-[#152a63]"
+    className="flex items-start gap-3 p-4 rounded-xl border-2 border-gray-200 hover:border-transparent hover:shadow-xl transition-all group bg-white hover:bg-gradient-to-br hover:from-[#B91C1C] hover:to-[#7F1D1D]"
   >
     <div className={`${bgColor} ${iconColor} p-2.5 rounded-xl shadow-md group-hover:scale-110 transition-transform`}>
       {icon}

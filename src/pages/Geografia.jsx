@@ -444,17 +444,17 @@ const Geografia = () => {
     };
 
     const getTipoColor = (tipo) => {
-        // Usando los colores de NGP para los diferentes tipos
+        // Usando los colores de UNIDOS para los diferentes tipos
         const colores = {
-            'País': 'bg-[#1E3A8A] bg-opacity-10 text-[#1E3A8A] border-[#1E3A8A] border-opacity-30',
+            'País': 'bg-[#B91C1C] bg-opacity-10 text-[#B91C1C] border-[#B91C1C] border-opacity-30',
             'Ciudad': 'bg-[#F59E0B] bg-opacity-10 text-[#F59E0B] border-[#F59E0B] border-opacity-30',
             'Municipio': 'bg-[#10B981] bg-opacity-10 text-[#10B981] border-[#10B981] border-opacity-30',
-            'Localidad': 'bg-[#8B5CF6] bg-opacity-10 text-[#8B5CF6] border-[#8B5CF6] border-opacity-30',
+            'Localidad': 'bg-[#B91C1C] bg-opacity-10 text-[#B91C1C] border-[#B91C1C] border-opacity-30',
             'Recinto': 'bg-[#EC4899] bg-opacity-10 text-[#EC4899] border-[#EC4899] border-opacity-30',
-            'Distrito': 'bg-[#3B82F6] bg-opacity-10 text-[#3B82F6] border-[#3B82F6] border-opacity-30',
+            'Distrito': 'bg-[#DC2626] bg-opacity-10 text-[#DC2626] border-[#DC2626] border-opacity-30',
             'Provincia': 'bg-[#14B8A6] bg-opacity-10 text-[#14B8A6] border-[#14B8A6] border-opacity-30',
             'Cantón': 'bg-[#F97316] bg-opacity-10 text-[#F97316] border-[#F97316] border-opacity-30',
-            'Comunidad': 'bg-[#8B5CF6] bg-opacity-10 text-[#8B5CF6] border-[#8B5CF6] border-opacity-30',
+            'Comunidad': 'bg-[#B91C1C] bg-opacity-10 text-[#B91C1C] border-[#B91C1C] border-opacity-30',
             'Zona': 'bg-[#06B6D4] bg-opacity-10 text-[#06B6D4] border-[#06B6D4] border-opacity-30',
             'Barrio': 'bg-[#D946EF] bg-opacity-10 text-[#D946EF] border-[#D946EF] border-opacity-30',
             'Manzano': 'bg-[#64748B] bg-opacity-10 text-[#64748B] border-[#64748B] border-opacity-30'
@@ -469,8 +469,8 @@ const Geografia = () => {
             <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 flex items-center justify-center">
                 <div className="text-center">
                     <div className="relative">
-                        <div className="w-20 h-20 border-4 border-gray-200 border-t-[#1E3A8A] rounded-full animate-spin"></div>
-                        <Globe className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-[#1E3A8A] w-8 h-8" />
+                        <div className="w-20 h-20 border-4 border-gray-200 border-t-[#B91C1C] rounded-full animate-spin"></div>
+                        <Globe className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-[#B91C1C] w-8 h-8" />
                     </div>
                     <p className="mt-4 text-gray-600 font-medium">Cargando parámetros geográficos...</p>
                 </div>
@@ -507,8 +507,8 @@ const Geografia = () => {
                 <div className="bg-white rounded-2xl shadow-sm border border-gray-200 p-6 mb-6">
                     <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
                         <div className="flex items-start gap-4">
-                            <div className="w-12 h-12 bg-[#1E3A8A] bg-opacity-10 rounded-xl flex items-center justify-center">
-                                <Globe className="w-6 h-6 text-[#1E3A8A]" />
+                            <div className="w-12 h-12 bg-[#B91C1C] bg-opacity-10 rounded-xl flex items-center justify-center">
+                                <Globe className="w-6 h-6 text-[#B91C1C]" />
                             </div>
                             <div>
                                 <h1 className="text-2xl font-bold text-gray-900">Parámetros Geográficos</h1>
@@ -530,7 +530,7 @@ const Geografia = () => {
                             )}
                             <button
                                 onClick={() => abrirModal()}
-                                className="bg-[#1E3A8A] hover:bg-[#152a63] text-white px-5 py-2 rounded-xl text-sm font-medium flex items-center gap-2 shadow-lg transition-all transform hover:-translate-y-0.5"
+                                className="bg-[#B91C1C] hover:bg-[#7F1D1D] text-white px-5 py-2 rounded-xl text-sm font-medium flex items-center gap-2 shadow-lg transition-all transform hover:-translate-y-0.5"
                             >
                                 <Plus size={18} />
                                 Nuevo Registro
@@ -542,7 +542,7 @@ const Geografia = () => {
                 {/* Panel de Filtros */}
                 <div className="bg-white rounded-2xl shadow-sm border border-gray-200 mb-6 overflow-hidden">
                     <div 
-                        className="p-4 bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white flex items-center justify-between cursor-pointer"
+                        className="p-4 bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white flex items-center justify-between cursor-pointer"
                         onClick={() => setMostrarFiltros(!mostrarFiltros)}
                     >
                         <div className="flex items-center gap-2">
@@ -569,7 +569,7 @@ const Geografia = () => {
                                             placeholder="Nombre o código..."
                                             value={busqueda}
                                             onChange={(e) => setBusqueda(e.target.value)}
-                                            className="w-full pl-10 pr-4 py-2.5 border border-gray-300 rounded-xl text-sm focus:ring-2 focus:ring-[#1E3A8A] focus:border-transparent outline-none transition-all"
+                                            className="w-full pl-10 pr-4 py-2.5 border border-gray-300 rounded-xl text-sm focus:ring-2 focus:ring-[#B91C1C] focus:border-transparent outline-none transition-all"
                                         />
                                         <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
                                     </div>
@@ -584,7 +584,7 @@ const Geografia = () => {
                                         <select
                                             value={filtroTipo}
                                             onChange={(e) => setFiltroTipo(e.target.value)}
-                                            className="w-full pl-4 pr-10 py-2.5 border border-gray-300 rounded-xl text-sm focus:ring-2 focus:ring-[#1E3A8A] focus:border-transparent outline-none appearance-none"
+                                            className="w-full pl-4 pr-10 py-2.5 border border-gray-300 rounded-xl text-sm focus:ring-2 focus:ring-[#B91C1C] focus:border-transparent outline-none appearance-none"
                                         >
                                             <option value="">Todos los tipos</option>
                                             {tiposDisponibles.map(tipo => (
@@ -604,7 +604,7 @@ const Geografia = () => {
                                         <select
                                             value={filtroPadre}
                                             onChange={(e) => setFiltroPadre(e.target.value)}
-                                            className="w-full pl-4 pr-10 py-2.5 border border-gray-300 rounded-xl text-sm focus:ring-2 focus:ring-[#1E3A8A] focus:border-transparent outline-none appearance-none"
+                                            className="w-full pl-4 pr-10 py-2.5 border border-gray-300 rounded-xl text-sm focus:ring-2 focus:ring-[#B91C1C] focus:border-transparent outline-none appearance-none"
                                         >
                                             <option value="">Todos los padres</option>
                                             <option value="sin_padre">Sin padre (nivel superior)</option>
@@ -638,7 +638,7 @@ const Geografia = () => {
                 {/* Tabla de Registros */}
                 <div className="bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden">
                     {/* Cabecera de tabla */}
-                    <div className="px-6 py-4 bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white flex items-center justify-between">
+                    <div className="px-6 py-4 bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white flex items-center justify-between">
                         <div className="flex items-center gap-2">
                             <span className="text-sm font-medium">
                                 Mostrando {registrosFiltrados.length} de {registros.length} registros
@@ -673,7 +673,7 @@ const Geografia = () => {
                                 {(busqueda || filtroTipo || filtroPadre) && (
                                     <button
                                         onClick={limpiarFiltros}
-                                        className="inline-flex items-center gap-2 px-4 py-2 bg-[#1E3A8A] text-white rounded-xl text-sm font-medium hover:bg-[#152a63] transition"
+                                        className="inline-flex items-center gap-2 px-4 py-2 bg-[#B91C1C] text-white rounded-xl text-sm font-medium hover:bg-[#7F1D1D] transition"
                                     >
                                         <X size={16} />
                                         Limpiar filtros
@@ -699,16 +699,16 @@ const Geografia = () => {
                                         return (
                                             <tr 
                                                 key={reg.id_geografico} 
-                                                className={`${rowColor} hover:bg-[#1E3A8A] hover:bg-opacity-5 transition-colors group cursor-pointer`}
+                                                className={`${rowColor} hover:bg-[#B91C1C] hover:bg-opacity-5 transition-colors group cursor-pointer`}
                                                 onClick={() => abrirDetalle(reg)}
                                             >
-                                                <td className="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-400 group-hover:text-[#1E3A8A]">
+                                                <td className="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-400 group-hover:text-[#B91C1C]">
                                                     {index + 1}
                                                 </td>
                                                 <td className="px-6 py-4 whitespace-nowrap">
                                                     <div className="flex items-center">
                                                         <div>
-                                                            <div className="text-sm font-semibold text-gray-900 group-hover:text-[#1E3A8A]">{reg.nombre}</div>
+                                                            <div className="text-sm font-semibold text-gray-900 group-hover:text-[#B91C1C]">{reg.nombre}</div>
                                                         </div>
                                                     </div>
                                                 </td>
@@ -725,7 +725,7 @@ const Geografia = () => {
                                                     </span>
                                                 </td>
                                                 <td className="px-6 py-4 whitespace-nowrap">
-                                                    <span className="text-sm text-gray-600 group-hover:text-[#1E3A8A]">
+                                                    <span className="text-sm text-gray-600 group-hover:text-[#B91C1C]">
                                                         {reg.nombre_padre || (
                                                             <span className="text-gray-400">Sin padre</span>
                                                         )}
@@ -762,7 +762,7 @@ const Geografia = () => {
                         <div className="px-6 py-4 bg-gray-50 border-t border-gray-200">
                             <div className="flex items-center justify-between text-sm">
                                 <span className="text-gray-500">Total de registros: {registros.length}</span>
-                                <span className="text-[#1E3A8A] font-medium">Página 1 de 1</span>
+                                <span className="text-[#B91C1C] font-medium">Página 1 de 1</span>
                             </div>
                         </div>
                     )}
@@ -775,7 +775,7 @@ const Geografia = () => {
                     <div className="bg-white rounded-2xl shadow-2xl w-full max-w-2xl max-h-[90vh] overflow-hidden">
                         
                         {/* Header del modal */}
-                        <div className="bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white px-6 py-4 flex justify-between items-center">
+                        <div className="bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white px-6 py-4 flex justify-between items-center">
                             <div className="flex items-center gap-3">
                                 <div className="w-8 h-8 bg-white/10 rounded-lg flex items-center justify-center">
                                     {modoEdicion ? <Edit size={18} /> : <Plus size={18} />}
@@ -814,7 +814,7 @@ const Geografia = () => {
                                         value={nuevoRegistro.nombre}
                                         onChange={handleInputChange}
                                         required
-                                        className="w-full px-4 py-3 border border-gray-300 rounded-xl text-sm focus:ring-2 focus:ring-[#1E3A8A] focus:border-transparent outline-none transition"
+                                        className="w-full px-4 py-3 border border-gray-300 rounded-xl text-sm focus:ring-2 focus:ring-[#B91C1C] focus:border-transparent outline-none transition"
                                         placeholder="Ej: Cercado"
                                     />
                                 </div>
@@ -829,7 +829,7 @@ const Geografia = () => {
                                         name="codigo"
                                         value={nuevoRegistro.codigo}
                                         onChange={handleInputChange}
-                                        className="w-full px-4 py-3 border border-gray-300 rounded-xl text-sm focus:ring-2 focus:ring-[#1E3A8A] focus:border-transparent outline-none transition"
+                                        className="w-full px-4 py-3 border border-gray-300 rounded-xl text-sm focus:ring-2 focus:ring-[#B91C1C] focus:border-transparent outline-none transition"
                                         placeholder="Ej: CBBA-CER"
                                     />
                                 </div>
@@ -844,7 +844,7 @@ const Geografia = () => {
                                         value={nuevoRegistro.tipo}
                                         onChange={handleInputChange}
                                         required
-                                        className="w-full px-4 py-3 border border-gray-300 rounded-xl text-sm focus:ring-2 focus:ring-[#1E3A8A] focus:border-transparent outline-none appearance-none"
+                                        className="w-full px-4 py-3 border border-gray-300 rounded-xl text-sm focus:ring-2 focus:ring-[#B91C1C] focus:border-transparent outline-none appearance-none"
                                     >
                                         <option value="">Selecciona un tipo...</option>
                                         {tiposDisponibles.map(t => (
@@ -862,7 +862,7 @@ const Geografia = () => {
                                         name="fk_id_geografico"
                                         value={nuevoRegistro.fk_id_geografico}
                                         onChange={handleInputChange}
-                                        className="w-full px-4 py-3 border border-gray-300 rounded-xl text-sm focus:ring-2 focus:ring-[#1E3A8A] focus:border-transparent outline-none appearance-none"
+                                        className="w-full px-4 py-3 border border-gray-300 rounded-xl text-sm focus:ring-2 focus:ring-[#B91C1C] focus:border-transparent outline-none appearance-none"
                                     >
                                         <option value="">Sin padre (nivel superior)</option>
                                         {padres
@@ -892,7 +892,7 @@ const Geografia = () => {
                                 <button
                                     type="submit"
                                     disabled={guardando}
-                                    className="flex-1 px-6 py-3 bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white rounded-xl font-medium hover:from-[#152a63] hover:to-[#0f1f4a] transition disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
+                                    className="flex-1 px-6 py-3 bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white rounded-xl font-medium hover:from-[#7F1D1D] hover:to-[#450A0A] transition disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
                                 >
                                     {guardando ? (
                                         <>
@@ -915,7 +915,7 @@ const Geografia = () => {
                     <div className="bg-white rounded-2xl shadow-2xl w-full max-w-3xl max-h-[90vh] overflow-hidden">
                         
                         {/* Header */}
-                        <div className="bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white px-6 py-4 flex justify-between items-center">
+                        <div className="bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white px-6 py-4 flex justify-between items-center">
                             <div className="flex items-center gap-3">
                                 <div className="w-8 h-8 bg-white/10 rounded-lg flex items-center justify-center">
                                     <MapPin size={18} />
@@ -946,7 +946,7 @@ const Geografia = () => {
                                 <div className="grid grid-cols-2 gap-4">
                                     <div>
                                         <p className="text-xs text-gray-500">Nombre</p>
-                                        <p className="text-sm font-medium text-[#1E3A8A]">{registroDetalle.nombre}</p>
+                                        <p className="text-sm font-medium text-[#B91C1C]">{registroDetalle.nombre}</p>
                                     </div>
                                     <div>
                                         <p className="text-xs text-gray-500">Código</p>
@@ -973,7 +973,7 @@ const Geografia = () => {
                                 {detallePadre ? (
                                     <div className="flex items-center justify-between">
                                         <div>
-                                            <p className="text-base font-semibold text-[#1E3A8A]">{detallePadre.nombre}</p>
+                                            <p className="text-base font-semibold text-[#B91C1C]">{detallePadre.nombre}</p>
                                             <p className="text-xs text-gray-500">{detallePadre.tipo}</p>
                                         </div>
                                         <button
@@ -1012,9 +1012,9 @@ const Geografia = () => {
                                                     cerrarDetalle();
                                                     abrirDetalle(h);
                                                 }}
-                                                className="text-left bg-white border border-gray-200 rounded-xl p-4 hover:border-[#1E3A8A] hover:shadow-md transition-all"
+                                                className="text-left bg-white border border-gray-200 rounded-xl p-4 hover:border-[#B91C1C] hover:shadow-md transition-all"
                                             >
-                                                <p className="font-medium text-[#1E3A8A]">{h.nombre}</p>
+                                                <p className="font-medium text-[#B91C1C]">{h.nombre}</p>
                                                 <p className="text-xs text-gray-500 mt-1">
                                                     <span className={`inline-flex items-center px-2 py-0.5 rounded-full text-xs border ${getTipoColor(h.tipo)}`}>
                                                         {h.tipo}
@@ -1037,7 +1037,7 @@ const Geografia = () => {
                                         cerrarDetalle();
                                         abrirModal(registroDetalle);
                                     }}
-                                    className="flex-1 px-6 py-3 bg-[#1E3A8A] hover:bg-[#152a63] text-white rounded-xl font-medium transition flex items-center justify-center gap-2"
+                                    className="flex-1 px-6 py-3 bg-[#B91C1C] hover:bg-[#7F1D1D] text-white rounded-xl font-medium transition flex items-center justify-center gap-2"
                                 >
                                     <Edit size={16} />
                                     Editar
@@ -1073,7 +1073,7 @@ const Geografia = () => {
                     <div className="bg-white rounded-2xl shadow-2xl w-full max-w-2xl max-h-[90vh] overflow-hidden">
                         
                         {/* Header */}
-                        <div className="bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white px-6 py-4 flex justify-between items-center">
+                        <div className="bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white px-6 py-4 flex justify-between items-center">
                             <div className="flex items-center gap-3">
                                 <div className="w-8 h-8 bg-white/10 rounded-lg flex items-center justify-center">
                                     <Layers size={18} />
@@ -1102,14 +1102,14 @@ const Geografia = () => {
                                         type="text"
                                         value={nuevoTipo}
                                         onChange={(e) => setNuevoTipo(e.target.value)}
-                                        className="flex-1 px-4 py-3 border border-gray-300 rounded-xl text-sm focus:ring-2 focus:ring-[#1E3A8A] focus:border-transparent outline-none"
+                                        className="flex-1 px-4 py-3 border border-gray-300 rounded-xl text-sm focus:ring-2 focus:ring-[#B91C1C] focus:border-transparent outline-none"
                                         placeholder="Ej: Distrito, Provincia, Cantón..."
                                     />
                                     <button
                                         type="button"
                                         onClick={crearTipo}
                                         disabled={cargandoTipos}
-                                        className="px-6 py-3 bg-[#1E3A8A] text-white rounded-xl font-medium hover:bg-[#152a63] transition disabled:opacity-50"
+                                        className="px-6 py-3 bg-[#B91C1C] text-white rounded-xl font-medium hover:bg-[#7F1D1D] transition disabled:opacity-50"
                                     >
                                         Crear
                                     </button>
@@ -1132,7 +1132,7 @@ const Geografia = () => {
                                         setTipoAEliminar(e.target.value);
                                         setReemplazoTipo('');
                                     }}
-                                    className="w-full px-4 py-3 border border-gray-300 rounded-xl text-sm focus:ring-2 focus:ring-[#1E3A8A] focus:border-transparent outline-none mb-4"
+                                    className="w-full px-4 py-3 border border-gray-300 rounded-xl text-sm focus:ring-2 focus:ring-[#B91C1C] focus:border-transparent outline-none mb-4"
                                 >
                                     <option value="">Selecciona un tipo...</option>
                                     {tiposDisponibles.map(t => {

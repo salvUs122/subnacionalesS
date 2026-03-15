@@ -225,7 +225,7 @@ const MiRecinto = () => {
     if (loading) {
         return (
             <div className="p-4 sm:p-6 md:p-8 flex items-center justify-center min-h-screen">
-                <Loader className="w-8 h-8 animate-spin text-[#1E3A8A]" />
+                <Loader className="w-8 h-8 animate-spin text-[#B91C1C]" />
             </div>
         );
     }
@@ -247,7 +247,7 @@ const MiRecinto = () => {
     return (
         <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100">
             {/* Header */}
-            <div className="bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white shadow-lg sticky top-0 z-10">
+            <div className="bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white shadow-lg sticky top-0 z-10">
                 <div className="px-4 sm:px-6 md:px-8 max-w-7xl mx-auto">
                     <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4 py-4 sm:py-6">
                         <div className="min-w-0">
@@ -273,9 +273,9 @@ const MiRecinto = () => {
                     <div className="bg-white rounded-lg sm:rounded-xl shadow-sm border border-gray-200 p-4 sm:p-6 mb-6 sm:mb-8">
                         <h2 className="text-lg sm:text-xl font-bold text-gray-900 mb-3 sm:mb-4">Información del Recinto</h2>
                         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 sm:gap-4">
-                            <div className="bg-gradient-to-br from-[#1E3A8A]/10 to-[#1E3A8A]/5 p-3 sm:p-4 rounded-lg">
+                            <div className="bg-gradient-to-br from-[#B91C1C]/10 to-[#B91C1C]/5 p-3 sm:p-4 rounded-lg">
                                 <p className="text-xs sm:text-sm text-gray-600 font-medium">Recinto</p>
-                                <p className="text-lg sm:text-2xl font-bold text-[#1E3A8A] break-words">{miRecinto.nombre}</p>
+                                <p className="text-lg sm:text-2xl font-bold text-[#B91C1C] break-words">{miRecinto.nombre}</p>
                             </div>
                             <div className="bg-gradient-to-br from-[#F59E0B]/10 to-[#F59E0B]/5 p-3 sm:p-4 rounded-lg">
                                 <p className="text-xs sm:text-sm text-gray-600 font-medium">Distrito</p>
@@ -293,7 +293,7 @@ const MiRecinto = () => {
                     {/* Mesas Listado */}
                     <div className="lg:col-span-1">
                         <div className="bg-white rounded-lg sm:rounded-xl shadow-sm border border-gray-200 overflow-hidden">
-                            <div className="px-4 sm:px-6 py-3 sm:py-4 bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white">
+                            <div className="px-4 sm:px-6 py-3 sm:py-4 bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white">
                                 <h3 className="font-bold flex items-center gap-2 text-sm sm:text-base">
                                     <Users size={16} className="sm:w-5 sm:h-5" />
                                     Mesas ({mesas.length})
@@ -315,7 +315,7 @@ const MiRecinto = () => {
                                                 key={mesa.id_mesa}
                                                 onClick={() => setSelectedMesa(mesa)}
                                                 className={`w-full p-3 sm:p-4 text-left transition hover:bg-gray-50 text-sm sm:text-base ${
-                                                    isSelected ? 'bg-[#1E3A8A]/5 border-l-4 border-[#1E3A8A]' : ''
+                                                    isSelected ? 'bg-[#B91C1C]/5 border-l-4 border-[#B91C1C]' : ''
                                                 }`}
                                             >
                                                 <div className="font-semibold text-gray-900">Mesa {mesa.numero_mesa}</div>
@@ -425,7 +425,7 @@ const MiRecinto = () => {
                                                 value={votosNulos}
                                                 onChange={(e) => setVotosNulos(e.target.value)}
                                                 min="0"
-                                                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#1E3A8A] focus:border-transparent text-sm"
+                                                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#B91C1C] focus:border-transparent text-sm"
                                                 placeholder="0"
                                             />
                                         </div>
@@ -436,7 +436,7 @@ const MiRecinto = () => {
                                                 value={votosBlancos}
                                                 onChange={(e) => setVotosBlancos(e.target.value)}
                                                 min="0"
-                                                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#1E3A8A] focus:border-transparent text-sm"
+                                                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#B91C1C] focus:border-transparent text-sm"
                                                 placeholder="0"
                                             />
                                         </div>
@@ -448,7 +448,7 @@ const MiRecinto = () => {
                                         <textarea
                                             value={observaciones}
                                             onChange={(e) => setObservaciones(e.target.value)}
-                                            className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#1E3A8A] focus:border-transparent text-sm"
+                                            className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#B91C1C] focus:border-transparent text-sm"
                                             placeholder="Notas..."
                                             rows="2"
                                         />
@@ -461,7 +461,7 @@ const MiRecinto = () => {
                                             type="file"
                                             accept="image/jpeg,image/png,application/pdf"
                                             onChange={(e) => setImagenActa(e.target.files?.[0] || null)}
-                                            className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#1E3A8A] focus:border-transparent text-sm"
+                                            className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#B91C1C] focus:border-transparent text-sm"
                                         />
                                         {imagenActa && (
                                             <p className="text-xs text-[#10B981] mt-1">
@@ -471,14 +471,14 @@ const MiRecinto = () => {
                                     </div>
 
                                     {/* Resumen */}
-                                    <div className="bg-gradient-to-r from-[#1E3A8A]/5 to-[#10B981]/5 p-3 rounded-lg border border-[#1E3A8A]/20">
+                                    <div className="bg-gradient-to-r from-[#B91C1C]/5 to-[#10B981]/5 p-3 rounded-lg border border-[#B91C1C]/20">
                                         <p className="text-xs text-gray-600 mb-1">
                                             <span className="font-semibold">Alcalde:</span> {totalVotosAlcalde} | 
                                             <span className="font-semibold ml-2">Concejal:</span> {totalVotosConcejal} | 
                                             <span className="font-semibold ml-2">Nulos:</span> {toInt(votosNulos)} | 
                                             <span className="font-semibold ml-2">Blancos:</span> {toInt(votosBlancos)}
                                         </p>
-                                        <p className="text-sm font-bold text-[#1E3A8A]">Total: {totalGeneral}</p>
+                                        <p className="text-sm font-bold text-[#B91C1C]">Total: {totalGeneral}</p>
                                     </div>
 
                                     <div className="flex gap-2 pt-3">
@@ -504,7 +504,7 @@ const MiRecinto = () => {
                         {/* Actas de Mesa Seleccionada */}
                         {selectedMesa && (
                             <div className="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
-                                <div className="px-6 py-4 bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white">
+                                <div className="px-6 py-4 bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white">
                                     <h3 className="font-bold">
                                         Actas de Mesa {selectedMesa.numero_mesa} ({actas.length})
                                     </h3>
@@ -533,7 +533,7 @@ const MiRecinto = () => {
                                                         <td className="px-4 py-3 text-gray-900">
                                                             {new Date(acta.fecha_registro).toLocaleDateString()}
                                                         </td>
-                                                        <td className="px-4 py-3 text-center font-semibold text-[#1E3A8A]">
+                                                        <td className="px-4 py-3 text-center font-semibold text-[#B91C1C]">
                                                             {acta.votos_validos || 0}
                                                         </td>
                                                         <td className="px-4 py-3 text-center text-gray-600">

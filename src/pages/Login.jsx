@@ -2,29 +2,27 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Eye, EyeOff, BarChart3, User, LockKeyhole, Shield, LogIn } from 'lucide-react';
 
+const fotos = ['/Foto1.png', '/Foto2.png', '/Foto3.png'];
+
 const Login = () => {
   const navigate = useNavigate();
   const [showPassword, setShowPassword] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
-
-  // ✅ IMÁGENES ROTATIVAS (1s) + DIFUMINADO
-  const images = ['/cochabamba.jpg', '/plazab.jpg', '/plazap.jpg'];
-  const [currentImage, setCurrentImage] = useState(0);
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrentImage((prev) => (prev + 1) % images.length);
-    }, 3500); // ⏱ 1 segundo
-
-    return () => clearInterval(interval);
-  }, []);
+  const [fotoActual, setFotoActual] = useState(0);
 
   const [formData, setFormData] = useState({
     nombre_usuario: '',
     contrasena: '',
-    rol: 'Administrador',
   });
+
+  // Rotacion automatica de fotos cada 4 segundos
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setFotoActual((prev) => (prev + 1) % fotos.length);
+    }, 4000);
+    return () => clearInterval(interval);
+  }, []);
 
   const handleLogin = async (e) => {
     e.preventDefault();
@@ -34,7 +32,6 @@ const Login = () => {
     try {
       const API_URL = import.meta.env.VITE_API_URL;
 
-      // Llamar al backend para login
       const response = await fetch(`${API_URL}/auth/login`, {
         method: 'POST',
         headers: {
@@ -53,11 +50,8 @@ const Login = () => {
       }
 
       if (data.success) {
-        // Guardar token y usuario en localStorage
         localStorage.setItem('token', data.data.token);
         localStorage.setItem('usuario', JSON.stringify(data.data.usuario));
-
-        // Navegar al dashboard
         navigate('/dashboard');
       } else {
         throw new Error(data.message || 'Error al iniciar sesión');
@@ -82,26 +76,15 @@ const Login = () => {
 
   return (
     <div className="flex flex-col md:flex-row h-screen w-full font-sans overflow-hidden">
-      {/* PANEL IZQUIERDO - FORMULARIO CON DEGRADADO AZUL-NARANJA */}
-      <div className="w-full md:w-[480px] lg:w-[520px] bg-gradient-to-br from-[#0A1A3F] via-[#0A1A3F] to-[#F59E0B] flex flex-col relative shadow-2xl z-20 h-auto md:h-full overflow-y-auto">
+      {/* PANEL IZQUIERDO - FORMULARIO */}
+      <div className="w-full md:w-[480px] lg:w-[520px] bg-gradient-to-br from-[#450A0A] via-[#450A0A] to-[#F59E0B] flex flex-col relative shadow-2xl z-20 h-auto md:h-full overflow-y-auto">
         <div className="min-h-screen md:min-h-full flex flex-col justify-center p-4 sm:p-8 md:p-10 bg-black/20 backdrop-blur-sm">
-          {/* Logo y título */}
+          {/* Logo */}
           <div className="flex flex-col items-center mb-6 sm:mb-8">
-            <div className="mb-3 sm:mb-5 transform hover:scale-105 transition-transform bg-white/10 p-2 sm:p-4 rounded-2xl backdrop-blur-md">
-              <img
-                src="/logongp.jpg"
-                alt="Logo Sistema Electoral"
-                className="w-20 sm:w-28 h-auto object-contain"
-                onError={(e) => {
-                  console.error('Error cargando logo:', e);
-                  e.target.style.display = 'none';
-                }}
-              />
+            <div className="mb-3 sm:mb-5 transform hover:scale-105 transition-transform bg-white/10 p-3 sm:p-4 rounded-2xl backdrop-blur-md">
+              <img src="/Logo.png" alt="UNIDOS" className="h-20 sm:h-24 w-auto object-contain" />
             </div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-1 tracking-tight text-center">Bienvenido</h2>
-            <p className="text-white/80 text-xs sm:text-sm text-center max-w-[280px]">
-              Sistema de Cómputo Electoral 2026
-            </p>
+          
           </div>
 
           {/* Formulario */}
@@ -157,7 +140,7 @@ const Login = () => {
               </div>
             )}
 
-            {/* Botón Login - NARANJA */}
+            {/* Botón Login */}
             <div className="pt-2 sm:pt-4">
               <button
                 type="submit"
@@ -181,7 +164,7 @@ const Login = () => {
             </div>
           </form>
 
-          {/* ✅ Acceso Público (NO SE TOCA) */}
+          {/* Acceso Público */}
           <div className="mt-6 sm:mt-10">
             <div className="relative flex items-center py-3">
               <div className="flex-grow border-t border-white/20"></div>
@@ -199,38 +182,48 @@ const Login = () => {
             </button>
           </div>
 
-          {/* Footer (NO SE TOCA) */}
-          <p className="text-center text-white/40 text-xs mt-6 sm:mt-8">
-            © 2026 Sistema Electoral - Todos los derechos reservados
-          </p>
+          {/* Footer */}
+          
         </div>
       </div>
 
-      {/* PANEL DERECHO - IMAGEN COMPLETA CON SOMBRA AZUL */}
-      <div className="hidden md:flex flex-1 relative h-full overflow-hidden">
-        {/* ✅ FADE REAL: renderiza las 3 y solo una se ve */}
-        {images.map((img, index) => (
-          <img
-            key={img}
-            src={img}
-            alt="Fondo Electoral"
-            className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ease-in-out ${
-              index === currentImage ? 'opacity-100' : 'opacity-0'
-            }`}
-            onError={(e) => {
-              console.error('Error cargando imagen de fondo:', e);
-              e.target.style.display = 'none';
-            }}
-          />
+      {/* PANEL DERECHO - CARRUSEL DE FOTOS */}
+      <div className="hidden md:flex flex-1 relative h-full overflow-hidden bg-[#7F1D1D]">
+        {/* Fotos con transicion */}
+        {fotos.map((foto, index) => (
+          <div
+            key={foto}
+            className="absolute inset-0 transition-opacity duration-1000 ease-in-out"
+            style={{ opacity: fotoActual === index ? 1 : 0 }}
+          >
+            <img
+              src={foto}
+              alt={`Foto campaña ${index + 1}`}
+              className="w-full h-full object-cover"
+            />
+            {/* Overlay oscuro para legibilidad */}
+            <div className="absolute inset-0 bg-gradient-to-t from-[#450A0A]/80 via-transparent to-[#450A0A]/40"></div>
+          </div>
         ))}
 
-        {/* SOLO UNA SOMBRA AZUL QUE VIENE DE LA IZQUIERDA - SIN CUBRIR LA IMAGEN */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#0A1A3F] via-[#0A1A3F]/30 to-transparent pointer-events-none"></div>
+        {/* Indicadores de foto */}
+        <div className="absolute bottom-28 left-1/2 -translate-x-1/2 z-20 flex gap-2">
+          {fotos.map((_, index) => (
+            <button
+              key={index}
+              onClick={() => setFotoActual(index)}
+              className={`h-2 rounded-full transition-all duration-300 ${
+                fotoActual === index
+                  ? 'w-8 bg-[#F59E0B]'
+                  : 'w-2 bg-white/50 hover:bg-white/80'
+              }`}
+            />
+          ))}
+        </div>
 
-        {/* Contenido del panel derecho (NO SE TOCA) */}
-        <div className="absolute bottom-10 left-10 z-10 text-white">
-          <h3 className="text-2xl sm:text-3xl font-bold mb-2 drop-shadow-lg">Sistema Electoral 2026</h3>
-          <p className="text-base sm:text-lg drop-shadow-md">Transparencia y seguridad en cada voto</p>
+        {/* Logo y texto superpuesto en la parte inferior */}
+        <div className="absolute bottom-6 left-0 right-0 z-10 px-10">
+         
         </div>
       </div>
     </div>

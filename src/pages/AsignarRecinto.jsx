@@ -178,7 +178,7 @@ const AsignarRecinto = () => {
     if (loading) {
         return (
             <div className="p-8 flex items-center justify-center">
-                <Loader className="w-8 h-8 animate-spin text-[#1E3A8A]" />
+                <Loader className="w-8 h-8 animate-spin text-[#B91C1C]" />
             </div>
         );
     }
@@ -222,11 +222,11 @@ const AsignarRecinto = () => {
                 <form onSubmit={handleAsignar} className="space-y-6">
                     {/* Alerta si el jefe ya tiene asignación */}
                     {jefasActual && (
-                        <div className="bg-blue-50 border-l-4 border-blue-500 p-4 flex items-start gap-3 rounded">
-                            <AlertCircle className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
+                        <div className="bg-red-50 border-l-4 border-red-500 p-4 flex items-start gap-3 rounded">
+                            <AlertCircle className="w-5 h-5 text-red-600 flex-shrink-0 mt-0.5" />
                             <div>
-                                <p className="text-sm font-semibold text-blue-900">Asignación Existente</p>
-                                <p className="text-sm text-blue-700 mt-1">
+                                <p className="text-sm font-semibold text-red-900">Asignación Existente</p>
+                                <p className="text-sm text-red-700 mt-1">
                                     Este jefe ya tiene asignado el recinto <strong>"{jefasActual.nombre}"</strong>. 
                                     Un jefe debe tener SOLO UN recinto. Desactiva la asignación anterior para poder asignar otro.
                                 </p>
@@ -243,7 +243,7 @@ const AsignarRecinto = () => {
                             <select
                                 value={selectedJefe}
                                 onChange={(e) => setSelectedJefe(e.target.value)}
-                                className="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:outline-none focus:border-[#1E3A8A] transition"
+                                className="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:outline-none focus:border-[#B91C1C] transition"
                             >
                                 <option value="">-- Selecciona un jefe --</option>
                                 {jefes.map((j) => (
@@ -263,7 +263,7 @@ const AsignarRecinto = () => {
                                 value={selectedRecinto}
                                 onChange={(e) => setSelectedRecinto(e.target.value)}
                                 disabled={!!jefasActual}
-                                className="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:outline-none focus:border-[#1E3A8A] transition disabled:opacity-50 disabled:cursor-not-allowed"
+                                className="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:outline-none focus:border-[#B91C1C] transition disabled:opacity-50 disabled:cursor-not-allowed"
                             >
                                 <option value="">-- Selecciona un recinto --</option>
                                 {recintos.map((r) => (
@@ -278,7 +278,7 @@ const AsignarRecinto = () => {
                     <button
                         type="submit"
                         disabled={submitting || !!jefasActual}
-                        className="w-full bg-gradient-to-r from-[#8B5CF6] to-[#7C3AED] text-white font-bold py-3 px-6 rounded-lg hover:shadow-lg transition-all duration-200 flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
+                        className="w-full bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white font-bold py-3 px-6 rounded-lg hover:shadow-lg transition-all duration-200 flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
                     >
                         {submitting ? (
                             <>
@@ -297,7 +297,7 @@ const AsignarRecinto = () => {
 
             {/* Listado de Asignaciones */}
             <div className="bg-white rounded-xl shadow-lg overflow-hidden">
-                <div className="bg-gradient-to-r from-[#8B5CF6] to-[#7C3AED] px-8 py-4">
+                <div className="bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] px-8 py-4">
                     <h2 className="text-xl font-bold text-white">Asignaciones Actuales</h2>
                 </div>
 

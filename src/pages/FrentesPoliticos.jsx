@@ -17,7 +17,7 @@ const FrentesPoliticos = () => {
         id_frente: null,
         nombre: '',
         siglas: '',
-        color: '#1E3A8A',
+        color: '#B91C1C',
         logo: null
     });
 
@@ -80,7 +80,7 @@ const FrentesPoliticos = () => {
                 id_frente: frente.id_frente,
                 nombre: frente.nombre,
                 siglas: frente.siglas || '',
-                color: frente.color || '#1E3A8A',
+                color: frente.color || '#B91C1C',
                 logo: null
             });
             setPreviewImagen(frente.logo_url);
@@ -90,7 +90,7 @@ const FrentesPoliticos = () => {
                 id_frente: null,
                 nombre: '',
                 siglas: '',
-                color: '#1E3A8A',
+                color: '#B91C1C',
                 logo: null
             });
             setPreviewImagen(null);
@@ -105,7 +105,7 @@ const FrentesPoliticos = () => {
             id_frente: null,
             nombre: '',
             siglas: '',
-            color: '#1E3A8A',
+            color: '#B91C1C',
             logo: null
         });
         setPreviewImagen(null);
@@ -200,8 +200,8 @@ const FrentesPoliticos = () => {
             <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 flex items-center justify-center">
                 <div className="text-center">
                     <div className="relative">
-                        <div className="w-20 h-20 border-4 border-gray-200 border-t-[#1E3A8A] rounded-full animate-spin"></div>
-                        <Flag className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-[#1E3A8A] w-8 h-8" />
+                        <div className="w-20 h-20 border-4 border-gray-200 border-t-[#B91C1C] rounded-full animate-spin"></div>
+                        <Flag className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-[#B91C1C] w-8 h-8" />
                     </div>
                     <p className="mt-4 text-gray-600 font-medium">Cargando frentes políticos...</p>
                 </div>
@@ -215,7 +215,7 @@ const FrentesPoliticos = () => {
             <div className="mb-8">
                 <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
                     <div className="flex items-start gap-4">
-                        <div className="w-14 h-14 bg-gradient-to-br from-[#1E3A8A] to-[#152a63] rounded-2xl shadow-lg flex items-center justify-center">
+                        <div className="w-14 h-14 bg-gradient-to-br from-[#B91C1C] to-[#7F1D1D] rounded-2xl shadow-lg flex items-center justify-center">
                             <Flag className="w-8 h-8 text-white" />
                         </div>
                         <div>
@@ -230,7 +230,7 @@ const FrentesPoliticos = () => {
                     
                     <button
                         onClick={() => abrirModal()}
-                        className="flex items-center gap-2 bg-gradient-to-r from-[#1E3A8A] to-[#152a63] hover:from-[#152a63] hover:to-[#0f1f4a] text-white px-6 py-3 rounded-xl font-bold transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
+                        className="flex items-center gap-2 bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] hover:from-[#7F1D1D] hover:to-[#450A0A] text-white px-6 py-3 rounded-xl font-bold transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
                     >
                         <Plus size={20} />
                         Nuevo Frente Político
@@ -238,7 +238,7 @@ const FrentesPoliticos = () => {
                 </div>
                 
                 {/* Barra decorativa */}
-                <div className="w-32 h-1 bg-gradient-to-r from-[#1E3A8A] to-[#F59E0B] rounded-full mt-4 ml-4"></div>
+                <div className="w-32 h-1 bg-gradient-to-r from-[#B91C1C] to-[#F59E0B] rounded-full mt-4 ml-4"></div>
             </div>
 
             {/* Mensajes mejorados */}
@@ -270,7 +270,7 @@ const FrentesPoliticos = () => {
                     </p>
                     <button
                         onClick={() => abrirModal()}
-                        className="inline-flex items-center gap-2 bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white px-6 py-3 rounded-xl font-bold transition-all hover:shadow-lg transform hover:-translate-y-0.5"
+                        className="inline-flex items-center gap-2 bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white px-6 py-3 rounded-xl font-bold transition-all hover:shadow-lg transform hover:-translate-y-0.5"
                     >
                         <Plus size={18} />
                         Crear Primer Frente
@@ -286,7 +286,7 @@ const FrentesPoliticos = () => {
                             {/* Cabecera con color */}
                             <div 
                                 className="h-32 flex items-center justify-center p-4 relative overflow-hidden"
-                                style={{ backgroundColor: frente.color || '#1E3A8A' }}
+                                style={{ backgroundColor: frente.color || '#B91C1C' }}
                             >
                                 {/* Efecto de patrón */}
                                 <div className="absolute inset-0 bg-black/10"></div>
@@ -369,7 +369,7 @@ const FrentesPoliticos = () => {
                 <div className="fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center z-50 p-4 animate-fadeIn">
                     <div className="bg-white rounded-2xl shadow-2xl w-full max-w-2xl max-h-[90vh] overflow-hidden">
                         {/* Header del Modal */}
-                        <div className="bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white px-6 py-5">
+                        <div className="bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white px-6 py-5">
                             <div className="flex items-center justify-between">
                                 <div className="flex items-center gap-3">
                                     <div className="w-10 h-10 bg-white/10 rounded-xl flex items-center justify-center">
@@ -406,7 +406,7 @@ const FrentesPoliticos = () => {
                                         type="text"
                                         value={nuevoFrente.nombre}
                                         onChange={(e) => setNuevoFrente({ ...nuevoFrente, nombre: e.target.value })}
-                                        className="w-full pl-10 pr-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#1E3A8A] focus:outline-none transition"
+                                        className="w-full pl-10 pr-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#B91C1C] focus:outline-none transition"
                                         placeholder="Ej: Movimiento al Socialismo"
                                         required
                                     />
@@ -424,7 +424,7 @@ const FrentesPoliticos = () => {
                                         type="text"
                                         value={nuevoFrente.siglas}
                                         onChange={(e) => setNuevoFrente({ ...nuevoFrente, siglas: e.target.value })}
-                                        className="w-full pl-10 pr-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#1E3A8A] focus:outline-none transition"
+                                        className="w-full pl-10 pr-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#B91C1C] focus:outline-none transition"
                                         placeholder="Ej: MAS-IPSP"
                                     />
                                 </div>
@@ -448,8 +448,8 @@ const FrentesPoliticos = () => {
                                             type="text"
                                             value={nuevoFrente.color}
                                             onChange={(e) => setNuevoFrente({ ...nuevoFrente, color: e.target.value })}
-                                            className="w-full pl-10 pr-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#1E3A8A] focus:outline-none transition font-mono"
-                                            placeholder="#1E3A8A"
+                                            className="w-full pl-10 pr-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#B91C1C] focus:outline-none transition font-mono"
+                                            placeholder="#B91C1C"
                                         />
                                     </div>
                                 </div>
@@ -483,11 +483,11 @@ const FrentesPoliticos = () => {
                                 )}
 
                                 {/* Input de archivo */}
-                                <label className="flex flex-col items-center justify-center w-full h-32 border-2 border-dashed border-gray-300 rounded-xl cursor-pointer hover:border-[#1E3A8A] hover:bg-[#1E3A8A] hover:bg-opacity-5 transition-all">
+                                <label className="flex flex-col items-center justify-center w-full h-32 border-2 border-dashed border-gray-300 rounded-xl cursor-pointer hover:border-[#B91C1C] hover:bg-[#B91C1C] hover:bg-opacity-5 transition-all">
                                     <div className="flex flex-col items-center">
                                         <Camera className="w-8 h-8 mb-2 text-gray-400" />
                                         <p className="text-sm text-gray-600 font-medium">
-                                            <span className="text-[#1E3A8A] hover:underline">
+                                            <span className="text-[#B91C1C] hover:underline">
                                                 Seleccionar imagen
                                             </span>
                                         </p>
@@ -516,7 +516,7 @@ const FrentesPoliticos = () => {
                                 <button
                                     type="submit"
                                     disabled={cargando}
-                                    className="flex-1 px-6 py-3 bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white rounded-xl font-bold hover:from-[#152a63] hover:to-[#0f1f4a] transition flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
+                                    className="flex-1 px-6 py-3 bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white rounded-xl font-bold hover:from-[#7F1D1D] hover:to-[#450A0A] transition flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
                                 >
                                     {cargando ? (
                                         <>

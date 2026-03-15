@@ -6,12 +6,12 @@
 @tailwind utilities;
 
 :root {
-  --primary-red: #091772;
+  --primary-red: #B91C1C;
   --primary-gold: #ffa307;
   --primary-white: #fefefe;
-  --red-dark: #281071;
+  --red-dark: #7F1D1D;
   --gold-dark: #cc8206;
-  --gray-900: #212121;
+  --gray-900: #1a1a1a;
 }
 
 body {

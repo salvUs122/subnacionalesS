@@ -198,7 +198,7 @@ const GestionUsuarios = () => {
         <div className="flex flex-col gap-4 sm:gap-6">
           <div className="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-4">
             <div className="flex items-start gap-3 sm:gap-4">
-              <div className="w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-br from-[#1E3A8A] to-[#152a63] rounded-xl sm:rounded-2xl shadow-lg flex-shrink-0 flex items-center justify-center">
+              <div className="w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-br from-[#B91C1C] to-[#7F1D1D] rounded-xl sm:rounded-2xl shadow-lg flex-shrink-0 flex items-center justify-center">
                 <UserCircle className="w-6 h-6 sm:w-8 sm:h-8 text-white" />
               </div>
               <div className="flex-1 min-w-0">
@@ -214,14 +214,14 @@ const GestionUsuarios = () => {
 
             <button
               onClick={() => abrirModal()}
-              className="bg-gradient-to-r from-[#1E3A8A] to-[#152a63] hover:from-[#152a63] hover:to-[#0f1f4a] text-white px-4 sm:px-6 py-2.5 sm:py-3 rounded-lg sm:rounded-xl font-bold flex items-center justify-center gap-2 shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5 whitespace-nowrap text-sm sm:text-base flex-shrink-0"
+              className="bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] hover:from-[#7F1D1D] hover:to-[#450A0A] text-white px-4 sm:px-6 py-2.5 sm:py-3 rounded-lg sm:rounded-xl font-bold flex items-center justify-center gap-2 shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5 whitespace-nowrap text-sm sm:text-base flex-shrink-0"
             >
               <Plus size={18} /> <span className="hidden sm:inline">Nuevo Usuario</span><span className="sm:hidden">+</span>
             </button>
           </div>
 
           {/* Barra decorativa */}
-          <div className="w-24 h-1 bg-gradient-to-r from-[#1E3A8A] to-[#F59E0B] rounded-full"></div>
+          <div className="w-24 h-1 bg-gradient-to-r from-[#B91C1C] to-[#F59E0B] rounded-full"></div>
         </div>
       </div>
 
@@ -231,8 +231,8 @@ const GestionUsuarios = () => {
         {loading ? (
           <div className="p-8 sm:p-16 text-center">
             <div className="relative">
-              <div className="w-16 h-16 border-4 border-gray-200 border-t-[#1E3A8A] rounded-full animate-spin mx-auto mb-4"></div>
-              <Shield className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-[#1E3A8A] w-6 h-6" />
+              <div className="w-16 h-16 border-4 border-gray-200 border-t-[#B91C1C] rounded-full animate-spin mx-auto mb-4"></div>
+              <Shield className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-[#B91C1C] w-6 h-6" />
             </div>
             <p className="text-gray-600 font-medium mt-4 text-sm sm:text-base">Cargando usuarios...</p>
           </div>
@@ -247,7 +247,7 @@ const GestionUsuarios = () => {
             <div className="hidden sm:block overflow-x-auto">
               <table className="w-full">
                 <thead>
-                  <tr className="bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white">
+                  <tr className="bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white">
                     <th className="px-4 sm:px-6 py-3 sm:py-4 text-left text-xs font-bold uppercase tracking-wider">Usuario</th>
                     <th className="px-4 sm:px-6 py-3 sm:py-4 text-left text-xs font-bold uppercase tracking-wider">Rol</th>
                     <th className="px-4 sm:px-6 py-3 sm:py-4 text-left text-xs font-bold uppercase tracking-wider">Estado</th>
@@ -258,16 +258,16 @@ const GestionUsuarios = () => {
                   {usuarios.map((u, index) => (
                     <tr 
                       key={u.id_usuario} 
-                      className={`${index % 2 === 0 ? 'bg-white' : 'bg-gray-50'} hover:bg-[#1E3A8A] hover:bg-opacity-5 transition-colors group`}
+                      className={`${index % 2 === 0 ? 'bg-white' : 'bg-gray-50'} hover:bg-[#B91C1C] hover:bg-opacity-5 transition-colors group`}
                     >
                       {/* Usuario */}
                       <td className="px-4 sm:px-6 py-3 sm:py-4">
                         <div className="flex items-center gap-2 sm:gap-3">
-                          <div className="bg-gradient-to-br from-[#1E3A8A] to-[#152a63] p-1.5 sm:p-2 rounded-lg sm:rounded-xl text-white shadow-md flex-shrink-0">
+                          <div className="bg-gradient-to-br from-[#B91C1C] to-[#7F1D1D] p-1.5 sm:p-2 rounded-lg sm:rounded-xl text-white shadow-md flex-shrink-0">
                             <UserCircle size={18} />
                           </div>
                           <div className="min-w-0">
-                            <span className="font-bold text-gray-900 group-hover:text-[#1E3A8A] transition-colors text-sm break-words">
+                            <span className="font-bold text-gray-900 group-hover:text-[#B91C1C] transition-colors text-sm break-words">
                               @{u.nombre_usuario}
                             </span>
                             <p className="text-xs text-gray-400">ID: {u.id_usuario}</p>
@@ -344,7 +344,7 @@ const GestionUsuarios = () => {
                 <div key={u.id_usuario} className="p-4 hover:bg-gray-50 transition-colors">
                   <div className="flex items-start justify-between gap-3 mb-3">
                     <div className="flex items-center gap-3 min-w-0 flex-1">
-                      <div className="bg-gradient-to-br from-[#1E3A8A] to-[#152a63] p-2 rounded-lg text-white flex-shrink-0">
+                      <div className="bg-gradient-to-br from-[#B91C1C] to-[#7F1D1D] p-2 rounded-lg text-white flex-shrink-0">
                         <UserCircle size={20} />
                       </div>
                       <div className="min-w-0">
@@ -391,7 +391,7 @@ const GestionUsuarios = () => {
             <div className="px-4 sm:px-6 py-3 sm:py-4 bg-gray-50 border-t border-gray-200">
               <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs sm:text-sm">
                 <span className="text-gray-500">
-                  Mostrando <span className="font-bold text-[#1E3A8A]">{usuarios.length}</span> usuarios
+                  Mostrando <span className="font-bold text-[#B91C1C]">{usuarios.length}</span> usuarios
                 </span>
                 <div className="flex items-center gap-2">
                   <span className="w-2 h-2 bg-[#10B981] rounded-full animate-pulse"></span>
@@ -408,8 +408,8 @@ const GestionUsuarios = () => {
       {modalAbierto && (
         <div className="fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center z-50 p-4 animate-fadeIn">
           <div className="bg-white rounded-xl sm:rounded-2xl shadow-2xl w-full max-w-md sm:max-w-lg md:max-w-2xl max-h-[90vh] overflow-y-auto">
-            {/* Header Modal con gradiente NGP */}
-            <div className="bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white px-4 sm:px-6 py-4 sm:py-5 flex justify-between items-center sticky top-0 z-10">
+            {/* Header Modal con gradiente UNIDOS */}
+            <div className="bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white px-4 sm:px-6 py-4 sm:py-5 flex justify-between items-center sticky top-0 z-10">
               <div className="flex items-center gap-2 sm:gap-3 min-w-0">
                 <div className="w-8 h-8 sm:w-10 sm:h-10 bg-white/10 rounded-lg sm:rounded-xl flex items-center justify-center flex-shrink-0">
                   {modoEdicion ? <Edit size={18} /> : <Plus size={18} />}
@@ -435,7 +435,7 @@ const GestionUsuarios = () => {
 
               <div className="space-y-4 sm:space-y-5">
                 <div className="bg-gray-50 rounded-lg sm:rounded-xl p-4 sm:p-5 border border-gray-200">
-                  <h3 className="font-bold text-[#1E3A8A] text-xs sm:text-sm uppercase tracking-wide mb-4 flex items-center gap-2">
+                  <h3 className="font-bold text-[#B91C1C] text-xs sm:text-sm uppercase tracking-wide mb-4 flex items-center gap-2">
                     <Key size={14} className="sm:w-4 sm:h-4" />
                     Datos De Acceso
                   </h3>
@@ -453,7 +453,7 @@ const GestionUsuarios = () => {
                           value={nuevoUsuario.nombre_usuario}
                           onChange={handleInputChange}
                           required
-                          className="w-full pl-8 pr-4 py-2 sm:py-3 border-2 border-gray-200 rounded-lg sm:rounded-xl focus:border-[#1E3A8A] focus:outline-none transition text-sm sm:text-base"
+                          className="w-full pl-8 pr-4 py-2 sm:py-3 border-2 border-gray-200 rounded-lg sm:rounded-xl focus:border-[#B91C1C] focus:outline-none transition text-sm sm:text-base"
                           placeholder="jperez"
                         />
                       </div>
@@ -469,7 +469,7 @@ const GestionUsuarios = () => {
                         value={nuevoUsuario.contrasena}
                         onChange={handleInputChange}
                         required={!modoEdicion}
-                        className="w-full px-4 py-2 sm:py-3 border-2 border-gray-200 rounded-lg sm:rounded-xl focus:border-[#1E3A8A] focus:outline-none transition text-sm sm:text-base"
+                        className="w-full px-4 py-2 sm:py-3 border-2 border-gray-200 rounded-lg sm:rounded-xl focus:border-[#B91C1C] focus:outline-none transition text-sm sm:text-base"
                         placeholder={modoEdicion ? '•••••••• (dejar vacío para mantener)' : '••••••••'}
                       />
                       {modoEdicion && (
@@ -489,7 +489,7 @@ const GestionUsuarios = () => {
                         value={nuevoUsuario.id_rol}
                         onChange={handleInputChange}
                         required
-                        className="w-full px-4 py-2 sm:py-3 border-2 border-gray-200 rounded-lg sm:rounded-xl focus:border-[#1E3A8A] focus:outline-none appearance-none text-sm sm:text-base"
+                        className="w-full px-4 py-2 sm:py-3 border-2 border-gray-200 rounded-lg sm:rounded-xl focus:border-[#B91C1C] focus:outline-none appearance-none text-sm sm:text-base"
                       >
                         <option value="">Seleccione un rol</option>
                         {roles.map((rol) => (
@@ -516,7 +516,7 @@ const GestionUsuarios = () => {
                 <button
                   type="submit"
                   disabled={guardando}
-                  className="flex-1 px-4 py-2 sm:py-3 bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white rounded-lg sm:rounded-xl font-bold hover:from-[#152a63] hover:to-[#0f1f4a] transition disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2 text-sm sm:text-base"
+                  className="flex-1 px-4 py-2 sm:py-3 bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white rounded-lg sm:rounded-xl font-bold hover:from-[#7F1D1D] hover:to-[#450A0A] transition disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2 text-sm sm:text-base"
                 >
                   {guardando ? (
                     <>

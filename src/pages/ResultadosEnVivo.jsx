@@ -115,9 +115,9 @@ const ResultadosEnVivo = () => {
 
     return (
         <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 p-8">
-            {/* Header con gradiente NGP */}
+            {/* Header con gradiente UNIDOS */}
             <div className="max-w-7xl mx-auto mb-6 sm:mb-8">
-                <div className="bg-gradient-to-r from-[#1E3A8A] to-[#152a63] rounded-2xl sm:rounded-3xl shadow-2xl p-4 sm:p-6 md:p-8">
+                <div className="bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] rounded-2xl sm:rounded-3xl shadow-2xl p-4 sm:p-6 md:p-8">
                     <div className="flex flex-col sm:flex-row items-start gap-3 sm:items-center sm:justify-between">
                         <div className="flex items-center gap-2 sm:gap-4 min-w-0">
                             <button
@@ -127,8 +127,8 @@ const ResultadosEnVivo = () => {
                             >
                                 <ArrowLeft className="w-5 h-5 sm:w-6 sm:h-6 text-white" />
                             </button>
-                            <div className="p-2 sm:p-4 bg-white/20 rounded-lg sm:rounded-2xl backdrop-blur-lg flex-shrink-0">
-                                <BarChart3 className="w-6 h-6 sm:w-8 sm:h-8 md:w-12 md:h-12 text-white" />
+                            <div className="p-2 sm:p-3 bg-white/20 rounded-lg sm:rounded-2xl backdrop-blur-lg flex-shrink-0">
+                                <img src="/Logo.png" alt="UNIDOS" className="w-8 h-8 sm:w-10 sm:h-10 md:w-14 md:h-14 object-contain" />
                             </div>
                             <div className="min-w-0">
                                 <h1 className="text-2xl sm:text-3xl md:text-4xl font-black text-white mb-0 sm:mb-2">
@@ -160,7 +160,7 @@ const ResultadosEnVivo = () => {
                                     onClick={() => setCategoriaSeleccionada('todos')}
                                     className={`px-2 sm:px-3 py-1 sm:py-2 rounded text-xs sm:text-sm font-medium transition-all ${
                                         categoriaSeleccionada === 'todos'
-                                            ? 'bg-white text-[#1E3A8A] font-bold'
+                                            ? 'bg-white text-[#B91C1C] font-bold'
                                             : 'text-white hover:bg-white/20'
                                     }`}
                                 >
@@ -170,7 +170,7 @@ const ResultadosEnVivo = () => {
                                     onClick={() => setCategoriaSeleccionada('alcalde')}
                                     className={`px-2 sm:px-3 py-1 sm:py-2 rounded text-xs sm:text-sm font-medium transition-all ${
                                         categoriaSeleccionada === 'alcalde'
-                                            ? 'bg-white text-[#1E3A8A] font-bold'
+                                            ? 'bg-white text-[#B91C1C] font-bold'
                                             : 'text-white hover:bg-white/20'
                                     }`}
                                 >
@@ -180,7 +180,7 @@ const ResultadosEnVivo = () => {
                                     onClick={() => setCategoriaSeleccionada('concejal')}
                                     className={`px-2 sm:px-3 py-1 sm:py-2 rounded text-xs sm:text-sm font-medium transition-all ${
                                         categoriaSeleccionada === 'concejal'
-                                            ? 'bg-white text-[#1E3A8A] font-bold'
+                                            ? 'bg-white text-[#B91C1C] font-bold'
                                             : 'text-white hover:bg-white/20'
                                     }`}
                                 >
@@ -217,17 +217,17 @@ const ResultadosEnVivo = () => {
                 </div>
             </div>
 
-            {/* Estadísticas Rápidas con colores NGP */}
+            {/* Estadisticas Rapidas con colores UNIDOS */}
             <div className="max-w-7xl mx-auto mb-6 sm:mb-8 px-2 sm:px-4">
                 <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-4 gap-2 sm:gap-3 md:gap-6">
-                    <div className="bg-white rounded-lg sm:rounded-2xl shadow-lg p-3 sm:p-4 md:p-6 border-l-4 border-[#1E3A8A] hover:shadow-xl transition-all">
+                    <div className="bg-white rounded-lg sm:rounded-2xl shadow-lg p-3 sm:p-4 md:p-6 border-l-4 border-[#B91C1C] hover:shadow-xl transition-all">
                         <div className="flex items-center gap-2 sm:gap-3 mb-1 sm:mb-2">
-                            <div className="p-1 sm:p-2 bg-[#1E3A8A] bg-opacity-10 rounded">
-                                <FileText className="w-4 h-4 sm:w-5 sm:h-5 text-[#1E3A8A]" />
+                            <div className="p-1 sm:p-2 bg-[#B91C1C] bg-opacity-10 rounded">
+                                <FileText className="w-4 h-4 sm:w-5 sm:h-5 text-[#B91C1C]" />
                             </div>
                             <span className="text-xs sm:text-sm text-gray-600 font-semibold line-clamp-1">Actas</span>
                         </div>
-                        <p className="text-2xl sm:text-3xl md:text-4xl font-black text-[#1E3A8A]">{actasProcesadas}</p>
+                        <p className="text-2xl sm:text-3xl md:text-4xl font-black text-[#B91C1C]">{actasProcesadas}</p>
                         <p className="text-xs text-gray-500 mt-0.5 sm:mt-1">
                             {resumen.actasValidadas} validadas
                         </p>
@@ -260,14 +260,14 @@ const ResultadosEnVivo = () => {
                         </p>
                     </div>
 
-                    <div className="bg-white rounded-lg sm:rounded-2xl shadow-lg p-3 sm:p-4 md:p-6 border-l-4 border-purple-500 hover:shadow-xl transition-all">
+                    <div className="bg-white rounded-lg sm:rounded-2xl shadow-lg p-3 sm:p-4 md:p-6 border-l-4 border-[#B91C1C] hover:shadow-xl transition-all">
                         <div className="flex items-center gap-2 sm:gap-3 mb-1 sm:mb-2">
-                            <div className="p-1 sm:p-2 bg-purple-100 rounded">
-                                <Hash className="w-4 h-4 sm:w-5 sm:h-5 text-purple-500" />
+                            <div className="p-1 sm:p-2 bg-red-100 rounded">
+                                <Hash className="w-4 h-4 sm:w-5 sm:h-5 text-[#B91C1C]" />
                             </div>
                             <span className="text-xs sm:text-sm text-gray-600 font-semibold line-clamp-1">Frentes</span>
                         </div>
-                        <p className="text-2xl sm:text-3xl md:text-4xl font-black text-purple-500">{resultados.length}</p>
+                        <p className="text-2xl sm:text-3xl md:text-4xl font-black text-[#B91C1C]">{resultados.length}</p>
                         <p className="text-xs text-gray-500 mt-0.5 sm:mt-1">
                             Participando
                         </p>
@@ -308,7 +308,7 @@ const ResultadosEnVivo = () => {
 
                     {loading && resultados.length === 0 ? (
                         <div className="text-center py-16">
-                            <RefreshCw className="w-16 h-16 text-[#1E3A8A] animate-spin mx-auto mb-4" />
+                            <RefreshCw className="w-16 h-16 text-[#B91C1C] animate-spin mx-auto mb-4" />
                             <p className="text-gray-600 text-lg">Cargando resultados...</p>
                             <p className="text-gray-500 text-sm mt-2">
                                 Obteniendo datos del sistema electoral
@@ -355,7 +355,7 @@ const ResultadosEnVivo = () => {
                                                             ? 'bg-gradient-to-br from-gray-400 to-gray-500 ring-2 ring-gray-300'
                                                             : index === 2
                                                             ? 'bg-gradient-to-br from-amber-600 to-amber-700 ring-2 ring-amber-400'
-                                                            : 'bg-gradient-to-br from-[#1E3A8A] to-[#152a63] ring-1 ring-[#1E3A8A]/30'
+                                                            : 'bg-gradient-to-br from-[#B91C1C] to-[#7F1D1D] ring-1 ring-[#B91C1C]/30'
                                                         }
                                                     `}>
                                                         {esGanador ? <Trophy className="w-4 h-4" /> : <span className="text-xs">{index + 1}</span>}
@@ -363,7 +363,7 @@ const ResultadosEnVivo = () => {
 
                                                     {/* Tooltip al hover */}
                                                     <div className="absolute opacity-0 group-hover:opacity-100 transition-all z-30 pointer-events-none mt-12">
-                                                        <div className="bg-[#1E3A8A] text-white px-2 py-1 rounded text-xs whitespace-nowrap shadow-lg">
+                                                        <div className="bg-[#B91C1C] text-white px-2 py-1 rounded text-xs whitespace-nowrap shadow-lg">
                                                             <p className="font-bold">{votos.toLocaleString()}</p>
                                                         </div>
                                                     </div>
@@ -376,7 +376,7 @@ const ResultadosEnVivo = () => {
                                                                     className="w-full rounded-t-md transition-all duration-1000 ease-out group-hover:brightness-125"
                                                                     style={{
                                                                         height: `${barHeight}px`,
-                                                                        background: `linear-gradient(to top, ${frente.color || '#1E3A8A'}, ${frente.color || '#1E3A8A'}dd)`,
+                                                                        background: `linear-gradient(to top, ${frente.color || '#B91C1C'}, ${frente.color || '#B91C1C'}dd)`,
                                                                         minHeight: barHeight > 0 ? '2px' : '0px'
                                                                     }}
                                                                 />
@@ -388,13 +388,13 @@ const ResultadosEnVivo = () => {
                                                     <div className="text-center w-full">
                                                         <div 
                                                             className="w-6 h-6 sm:w-7 sm:h-7 mx-auto mb-0.5 rounded shadow-sm flex items-center justify-center"
-                                                            style={{ backgroundColor: frente.color || '#1E3A8A' }}
+                                                            style={{ backgroundColor: frente.color || '#B91C1C' }}
                                                         >
                                                             <p className="text-white font-black text-xs">
                                                                 {frente.siglas?.substring(0, 1)}
                                                             </p>
                                                         </div>
-                                                        <p className="text-xs font-bold text-[#1E3A8A] line-clamp-1">{frente.siglas}</p>
+                                                        <p className="text-xs font-bold text-[#B91C1C] line-clamp-1">{frente.siglas}</p>
                                                         <p className="text-xs text-gray-500 line-clamp-1 leading-tight">
                                                             {frente.nombre?.length > 12 ? frente.nombre.substring(0, 12) + '...' : frente.nombre}
                                                         </p>
@@ -480,7 +480,7 @@ const ResultadosEnVivo = () => {
                                                         <g key={`dona-${frente.id_frente}`}>
                                                             <path
                                                                 d={path}
-                                                                fill={frente.color || '#1E3A8A'}
+                                                                fill={frente.color || '#B91C1C'}
                                                                 stroke="white"
                                                                 strokeWidth="1"
                                                                 className="hover:opacity-80 transition-opacity cursor-pointer group"
@@ -502,10 +502,10 @@ const ResultadosEnVivo = () => {
                                                 <div key={`leyenda-${frente.id_frente}`} className="flex items-center gap-2 p-2 sm:p-3 rounded-lg bg-gray-50 hover:bg-gray-100 transition">
                                                     <div
                                                         className="w-4 h-4 sm:w-5 sm:h-5 rounded"
-                                                        style={{ backgroundColor: frente.color || '#1E3A8A' }}
+                                                        style={{ backgroundColor: frente.color || '#B91C1C' }}
                                                     />
                                                     <div className="flex-1 min-w-0">
-                                                        <p className="text-xs sm:text-sm font-bold text-[#1E3A8A] truncate">{frente.siglas}</p>
+                                                        <p className="text-xs sm:text-sm font-bold text-[#B91C1C] truncate">{frente.siglas}</p>
                                                         <p className="text-xs text-gray-500 truncate">{frente.nombre}</p>
                                                     </div>
                                                     <div className="text-right flex-shrink-0">
@@ -530,7 +530,7 @@ const ResultadosEnVivo = () => {
                                             className={`relative border-2 rounded-xl sm:rounded-2xl p-3 sm:p-4 md:p-6 transition-all hover:shadow-xl transform hover:-translate-y-1 ${
                                                 esGanador
                                                     ? 'border-[#F59E0B] bg-gradient-to-br from-[#F59E0B]/5 to-transparent'
-                                                    : 'border-gray-200 bg-white hover:border-[#1E3A8A]'
+                                                    : 'border-gray-200 bg-white hover:border-[#B91C1C]'
                                             }`}
                                         >
                                             {esGanador && (
@@ -543,19 +543,19 @@ const ResultadosEnVivo = () => {
                                                 <div className="flex items-center gap-2 sm:gap-4 min-w-0">
                                                     <div
                                                         className="w-10 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 rounded-lg sm:rounded-xl flex items-center justify-center text-white font-black text-lg sm:text-xl md:text-2xl shadow-lg flex-shrink-0"
-                                                        style={{ backgroundColor: frente.color || '#1E3A8A' }}
+                                                        style={{ backgroundColor: frente.color || '#B91C1C' }}
                                                     >
                                                         {index + 1}
                                                     </div>
                                                     <div className="min-w-0">
-                                                        <h3 className="text-lg sm:text-xl font-bold text-[#1E3A8A] mb-0 sm:mb-1 truncate">
+                                                        <h3 className="text-lg sm:text-xl font-bold text-[#B91C1C] mb-0 sm:mb-1 truncate">
                                                             {frente.siglas}
                                                         </h3>
                                                         <p className="text-xs sm:text-sm text-gray-600 line-clamp-1">{frente.nombre}</p>
                                                     </div>
                                                 </div>
                                                 <div className="text-right flex-shrink-0">
-                                                    <p className="text-xl sm:text-2xl md:text-3xl font-black text-[#1E3A8A] mb-0 sm:mb-1">
+                                                    <p className="text-xl sm:text-2xl md:text-3xl font-black text-[#B91C1C] mb-0 sm:mb-1">
                                                         {votos.toLocaleString()}
                                                     </p>
                                                     <p className="text-base sm:text-lg font-bold text-[#F59E0B]">
@@ -590,7 +590,7 @@ const ResultadosEnVivo = () => {
                                                         className="h-full rounded-full transition-all duration-500"
                                                         style={{ 
                                                             width: `${porcentaje}%`,
-                                                            backgroundColor: frente.color || '#1E3A8A'
+                                                            backgroundColor: frente.color || '#B91C1C'
                                                         }}
                                                     />
                                                 </div>

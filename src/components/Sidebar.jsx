@@ -32,15 +32,12 @@ const Sidebar = ({ isOpen, onClose }) => {
     console.log('esOperador (id_rol===2):', esOperador);
     console.log('menuPermitido:', menuPermitido);
 
-    // URL del backend para el logo
-   
-    const logoUrl = `/logongp.jpg`;
 
     return (
         <div className="h-screen w-72 bg-gradient-to-b from-gray-50 to-white border-r border-gray-200 flex flex-col shadow-xl overflow-hidden">
             
             {/* Header Institucional */}
-            <div className="relative bg-gradient-to-br from-[#1E3A8A] via-[#152a63] to-[#1E3A8A] px-4 sm:px-6 py-6 sm:py-8 overflow-hidden flex-shrink-0">
+            <div className="relative bg-gradient-to-br from-[#B91C1C] via-[#7F1D1D] to-[#B91C1C] px-4 sm:px-6 py-6 sm:py-8 overflow-hidden flex-shrink-0">
                 {/* Patrón decorativo de fondo */}
                 <div className="absolute inset-0 opacity-10">
                     <div className="absolute top-0 right-0 w-40 h-40 bg-white rounded-full -translate-y-20 translate-x-20"></div>
@@ -51,21 +48,13 @@ const Sidebar = ({ isOpen, onClose }) => {
                 <div className="relative z-10 flex items-center justify-between">
                     <div className="flex items-center gap-2 sm:gap-3">
                         <div className="w-10 h-10 sm:w-12 sm:h-12 bg-white rounded-xl flex items-center justify-center shadow-lg p-1 sm:p-1.5 overflow-hidden flex-shrink-0">
-                            <img 
-                                src={logoUrl} 
-                                alt="NGP Logo" 
-                                className="w-full h-full object-contain"
-                                onError={(e) => {
-                                    e.target.style.display = 'none';
-                                    e.target.parentElement.innerHTML = '<span class="text-[#1E3A8A] font-bold text-sm sm:text-lg">NGP</span>';
-                                }}
-                            />
+                            <img src="/Logo.png" alt="UNIDOS" className="w-full h-full object-contain" />
                         </div>
                         <div>
                             <h1 className="text-white font-bold text-lg sm:text-xl tracking-tight">
-                                S.E 2026
+                                UNIDOS
                             </h1>
-                            <p className="text-white/80 text-xs font-medium">Sistema Electoral</p>
+                            <p className="text-white/80 text-xs font-medium">Sistema Electoral 2026</p>
                         </div>
                     </div>
                     {/* Botón cerrar en móvil */}
@@ -84,7 +73,7 @@ const Sidebar = ({ isOpen, onClose }) => {
             <div className="px-3 sm:px-4 py-4 sm:py-5 border-b border-gray-200 flex-shrink-0">
                 <div className="bg-gradient-to-br from-gray-50 to-white border border-gray-200 rounded-xl p-3 sm:p-4 shadow-sm">
                     <div className="flex items-center gap-2 sm:gap-3 min-w-0">
-                        <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-[#1E3A8A] to-[#152a63] rounded-xl flex items-center justify-center shadow-md flex-shrink-0">
+                        <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-[#B91C1C] to-[#7F1D1D] rounded-xl flex items-center justify-center shadow-md flex-shrink-0">
                             <UserCircle className="w-6 h-6 sm:w-7 sm:h-7 text-white" />
                         </div>
                         <div className="flex-1 min-w-0">
@@ -124,8 +113,8 @@ const Sidebar = ({ isOpen, onClose }) => {
                                     transition-all duration-200 text-xs sm:text-sm font-semibold
                                     group relative overflow-hidden
                                     ${isActive 
-                                        ? 'bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white shadow-lg shadow-[#1E3A8A]/20 scale-[1.02]' 
-                                        : 'text-gray-600 hover:bg-gray-100 hover:text-[#1E3A8A]'
+                                        ? 'bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white shadow-lg shadow-[#B91C1C]/20 scale-[1.02]' 
+                                        : 'text-gray-600 hover:bg-gray-100 hover:text-[#B91C1C]'
                                     }
                                 `}
                             >
@@ -140,10 +129,10 @@ const Sidebar = ({ isOpen, onClose }) => {
                                     transition-all duration-200
                                     ${isActive 
                                         ? 'bg-white/20' 
-                                        : 'bg-gray-100 group-hover:bg-[#1E3A8A]/10'
+                                        : 'bg-gray-100 group-hover:bg-[#B91C1C]/10'
                                     }
                                 `}>
-                                    <Icon className={`w-4 h-4 sm:w-5 sm:h-5 ${isActive ? 'text-white' : 'text-gray-600 group-hover:text-[#1E3A8A]'}`} />
+                                    <Icon className={`w-4 h-4 sm:w-5 sm:h-5 ${isActive ? 'text-white' : 'text-gray-600 group-hover:text-[#B91C1C]'}`} />
                                 </div>
 
                                 {/* Texto */}
@@ -191,7 +180,7 @@ const Sidebar = ({ isOpen, onClose }) => {
                         Versión 2.0.0
                     </p>
                     <p className="text-[10px] text-gray-400">
-                        © 2026 NGP
+                        © 2026 UNIDOS
                     </p>
                 </div>
             </div>

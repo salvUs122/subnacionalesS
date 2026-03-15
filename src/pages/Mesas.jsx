@@ -382,7 +382,7 @@ const Mesas = () => {
       {/* Header */}
       <div className="mb-6 sm:mb-8">
         <div className="flex flex-col sm:flex-row sm:items-start gap-3 sm:gap-4">
-          <div className="w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-br from-[#1E3A8A] to-[#152a63] rounded-lg sm:rounded-2xl shadow-lg flex items-center justify-center flex-shrink-0">
+          <div className="w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-br from-[#B91C1C] to-[#7F1D1D] rounded-lg sm:rounded-2xl shadow-lg flex items-center justify-center flex-shrink-0">
             <Grid3x3 className="w-6 h-6 sm:w-8 sm:h-8 text-white" />
           </div>
           <div className="flex-1 min-w-0">
@@ -394,16 +394,16 @@ const Mesas = () => {
             </p>
           </div>
         </div>
-        <div className="w-24 h-1 bg-gradient-to-r from-[#1E3A8A] to-[#F59E0B] rounded-full mt-3 sm:mt-4 ml-0 sm:ml-4"></div>
+        <div className="w-24 h-1 bg-gradient-to-r from-[#B91C1C] to-[#F59E0B] rounded-full mt-3 sm:mt-4 ml-0 sm:ml-4"></div>
       </div>
 
-      {/* Tabs con colores NGP */}
+      {/* Tabs con colores UNIDOS */}
       <div className="flex gap-2 mb-6">
         <button
           onClick={() => setActiveTab('recintos')}
           className={`px-6 py-3 rounded-xl font-bold flex items-center gap-2 transition-all ${
             activeTab === 'recintos'
-              ? 'bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white shadow-lg'
+              ? 'bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white shadow-lg'
               : 'bg-white text-gray-600 hover:bg-gray-100 border border-gray-200'
           }`}
         >
@@ -414,7 +414,7 @@ const Mesas = () => {
           onClick={() => setActiveTab('mesas')}
           className={`px-6 py-3 rounded-xl font-bold flex items-center gap-2 transition-all ${
             activeTab === 'mesas'
-              ? 'bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white shadow-lg'
+              ? 'bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white shadow-lg'
               : 'bg-white text-gray-600 hover:bg-gray-100 border border-gray-200'
           }`}
         >
@@ -438,7 +438,7 @@ const Mesas = () => {
                   type="text"
                   value={buscarDistrito}
                   onChange={(e) => setBuscarDistrito(e.target.value)}
-                  className="w-full pl-9 pr-3 py-3 border-2 border-gray-200 rounded-xl focus:border-[#1E3A8A] focus:outline-none text-sm"
+                  className="w-full pl-9 pr-3 py-3 border-2 border-gray-200 rounded-xl focus:border-[#B91C1C] focus:outline-none text-sm"
                   placeholder="Buscar..."
                 />
               </div>
@@ -451,7 +451,7 @@ const Mesas = () => {
                     setBuscarDistrito('');
                     setRecintos([]);
                   }}
-                  className="w-full pl-4 pr-10 py-3 border-2 border-gray-200 rounded-xl focus:border-[#1E3A8A] focus:outline-none appearance-none"
+                  className="w-full pl-4 pr-10 py-3 border-2 border-gray-200 rounded-xl focus:border-[#B91C1C] focus:outline-none appearance-none"
                 >
                   <option value="">Selecciona un distrito...</option>
                   {distritosFiltrados.map(d => (
@@ -492,8 +492,8 @@ const Mesas = () => {
                         disabled={estaCargando}
                         className={`px-4 py-2.5 rounded-xl font-semibold text-sm border-2 transition-all flex items-center gap-2 ${
                           esSeleccionada
-                            ? 'bg-[#1E3A8A] border-[#1E3A8A] text-white shadow-lg scale-105'
-                            : 'bg-white border-gray-200 text-gray-700 hover:border-[#1E3A8A] hover:text-[#1E3A8A] hover:shadow-md'
+                            ? 'bg-[#B91C1C] border-[#B91C1C] text-white shadow-lg scale-105'
+                            : 'bg-white border-gray-200 text-gray-700 hover:border-[#B91C1C] hover:text-[#B91C1C] hover:shadow-md'
                         }`}
                       >
                         {estaCargando ? (
@@ -515,11 +515,11 @@ const Mesas = () => {
             <>
               <div className="flex justify-between items-center mb-4">
                 <p className="text-sm font-bold text-gray-600">
-                  Recintos en: <span className="text-[#1E3A8A]">{zonasPanelDistrito.find(z => String(z.id_geografico) === selectedZona)?.nombre}</span>
+                  Recintos en: <span className="text-[#B91C1C]">{zonasPanelDistrito.find(z => String(z.id_geografico) === selectedZona)?.nombre}</span>
                 </p>
                 <button
                   onClick={() => abrirModal('recinto')}
-                  className="flex items-center gap-2 bg-gradient-to-r from-[#1E3A8A] to-[#152a63] hover:from-[#152a63] hover:to-[#0f1f4a] text-white px-5 py-2.5 rounded-xl font-bold transition-all shadow-lg"
+                  className="flex items-center gap-2 bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] hover:from-[#7F1D1D] hover:to-[#450A0A] text-white px-5 py-2.5 rounded-xl font-bold transition-all shadow-lg"
                 >
                   <Plus className="w-5 h-5" />
                   Nuevo Recinto
@@ -528,7 +528,7 @@ const Mesas = () => {
 
               {cargando.recintos ? (
                 <div className="text-center py-12">
-                  <RefreshCw className="w-12 h-12 text-[#1E3A8A] animate-spin mx-auto mb-4" />
+                  <RefreshCw className="w-12 h-12 text-[#B91C1C] animate-spin mx-auto mb-4" />
                   <p className="text-gray-600">Cargando recintos...</p>
                 </div>
               ) : recintos.length === 0 ? (
@@ -542,15 +542,15 @@ const Mesas = () => {
                   {recintos.map(recinto => (
                     <div
                       key={recinto.id_recinto}
-                      className="bg-white rounded-2xl shadow-lg border-l-4 border-[#1E3A8A] p-6 hover:shadow-xl transition-all transform hover:-translate-y-1"
+                      className="bg-white rounded-2xl shadow-lg border-l-4 border-[#B91C1C] p-6 hover:shadow-xl transition-all transform hover:-translate-y-1"
                     >
                       <div className="flex items-start justify-between mb-4">
                         <div className="flex items-center gap-3">
-                          <div className="p-3 bg-[#1E3A8A] bg-opacity-10 rounded-xl">
-                            <Building2 className="w-6 h-6 text-[#1E3A8A]" />
+                          <div className="p-3 bg-[#B91C1C] bg-opacity-10 rounded-xl">
+                            <Building2 className="w-6 h-6 text-[#B91C1C]" />
                           </div>
                           <div>
-                            <h3 className="font-bold text-[#1E3A8A] text-lg">{recinto.nombre}</h3>
+                            <h3 className="font-bold text-[#B91C1C] text-lg">{recinto.nombre}</h3>
                             <p className="text-sm text-gray-600">{recinto.nombre_geografico}</p>
                           </div>
                         </div>
@@ -624,7 +624,7 @@ const Mesas = () => {
                     <select
                       value={selectedRecinto}
                       onChange={(e) => setSelectedRecinto(e.target.value)}
-                      className="w-full pl-4 pr-10 py-3 border-2 border-gray-200 rounded-xl focus:border-[#1E3A8A] focus:outline-none appearance-none"
+                      className="w-full pl-4 pr-10 py-3 border-2 border-gray-200 rounded-xl focus:border-[#B91C1C] focus:outline-none appearance-none"
                     >
                       <option value="">Selecciona un recinto...</option>
                       {todosLosRecintos.map(r => (
@@ -649,7 +649,7 @@ const Mesas = () => {
                       value={buscarCodigo}
                       onChange={(e) => setBuscarCodigo(e.target.value)}
                       disabled={!selectedRecinto}
-                      className="w-full pl-11 pr-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#1E3A8A] focus:outline-none disabled:bg-gray-100 disabled:cursor-not-allowed"
+                      className="w-full pl-11 pr-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#B91C1C] focus:outline-none disabled:bg-gray-100 disabled:cursor-not-allowed"
                       placeholder={selectedRecinto ? "Ej: 1A-123, MESA-001..." : "Primero selecciona un recinto"}
                     />
                   </div>
@@ -675,7 +675,7 @@ const Mesas = () => {
           {selectedRecinto ? (
             cargando.mesas ? (
               <div className="text-center py-12">
-                <RefreshCw className="w-12 h-12 text-[#1E3A8A] animate-spin mx-auto mb-4" />
+                <RefreshCw className="w-12 h-12 text-[#B91C1C] animate-spin mx-auto mb-4" />
                 <p className="text-gray-600">Cargando mesas...</p>
               </div>
             ) : mesasFiltradas.length === 0 ? (
@@ -701,7 +701,7 @@ const Mesas = () => {
                           <Grid3x3 className="w-5 h-5 text-[#10B981]" />
                         </div>
                         <div>
-                          <h3 className="font-bold text-[#1E3A8A]">Mesa {mesa.numero_mesa}</h3>
+                          <h3 className="font-bold text-[#B91C1C]">Mesa {mesa.numero_mesa}</h3>
                           <p className="text-xs text-gray-500">{mesa.codigo}</p>
                         </div>
                       </div>
@@ -755,12 +755,12 @@ const Mesas = () => {
         </div>
       )}
 
-      {/* Modal con colores NGP */}
+      {/* Modal con colores UNIDOS */}
       {showModal && (
         <div className="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 flex items-center justify-center p-4 animate-fadeIn">
           <div className="bg-white rounded-2xl shadow-2xl w-full max-w-md overflow-hidden">
             {/* Header del modal */}
-            <div className="bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white px-6 py-4">
+            <div className="bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white px-6 py-4">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3">
                   <div className="w-8 h-8 bg-white/10 rounded-lg flex items-center justify-center">
@@ -791,7 +791,7 @@ const Mesas = () => {
                       type="text"
                       value={formRecinto.nombre}
                       onChange={(e) => setFormRecinto({ ...formRecinto, nombre: e.target.value })}
-                      className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#1E3A8A] focus:outline-none"
+                      className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#B91C1C] focus:outline-none"
                       placeholder="Ej: Unidad Educativa San Agustín"
                     />
                   </div>
@@ -803,7 +803,7 @@ const Mesas = () => {
                       type="text"
                       value={formRecinto.direccion}
                       onChange={(e) => setFormRecinto({ ...formRecinto, direccion: e.target.value })}
-                      className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#1E3A8A] focus:outline-none"
+                      className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#B91C1C] focus:outline-none"
                       placeholder="Ej: Av. Principal #123"
                     />
                   </div>
@@ -819,7 +819,7 @@ const Mesas = () => {
                         setSelectedModalZona('');
                         setFormRecinto(prev => ({ ...prev, id_geografico: '' }));
                       }}
-                      className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#1E3A8A] focus:outline-none"
+                      className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#B91C1C] focus:outline-none"
                     >
                       <option value="">Selecciona un distrito...</option>
                       {distritos.map(d => (
@@ -848,7 +848,7 @@ const Mesas = () => {
                             setSelectedModalZona(e.target.value);
                             setFormRecinto(prev => ({ ...prev, id_geografico: e.target.value }));
                           }}
-                          className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#1E3A8A] focus:outline-none"
+                          className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#B91C1C] focus:outline-none"
                         >
                           <option value="">Selecciona una zona...</option>
                           {zonasDelModalDistrito.map(z => (
@@ -873,7 +873,7 @@ const Mesas = () => {
                       type="text"
                       value={formMesa.codigo}
                       onChange={(e) => setFormMesa({ ...formMesa, codigo: e.target.value })}
-                      className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#1E3A8A] focus:outline-none"
+                      className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#B91C1C] focus:outline-none"
                       placeholder="Ej: MESA-001"
                     />
                   </div>
@@ -885,7 +885,7 @@ const Mesas = () => {
                       type="number"
                       value={formMesa.numero_mesa}
                       onChange={(e) => setFormMesa({ ...formMesa, numero_mesa: e.target.value })}
-                      className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#1E3A8A] focus:outline-none"
+                      className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#B91C1C] focus:outline-none"
                       placeholder="Ej: 1"
                     />
                   </div>
@@ -897,7 +897,7 @@ const Mesas = () => {
                       type="text"
                       value={formMesa.descripcion}
                       onChange={(e) => setFormMesa({ ...formMesa, descripcion: e.target.value })}
-                      className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#1E3A8A] focus:outline-none"
+                      className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#B91C1C] focus:outline-none"
                       placeholder="Ej: Mesa 1 - Zona A"
                     />
                   </div>
@@ -908,7 +908,7 @@ const Mesas = () => {
                     <select
                       value={formMesa.id_recinto}
                       onChange={(e) => setFormMesa({ ...formMesa, id_recinto: e.target.value })}
-                      className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#1E3A8A] focus:outline-none"
+                      className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-[#B91C1C] focus:outline-none"
                     >
                       <option value="">Selecciona un recinto...</option>
                       {todosLosRecintos.map(r => (
@@ -933,7 +933,7 @@ const Mesas = () => {
               <button
                 onClick={modalType === 'recinto' ? guardarRecinto : guardarMesa}
                 disabled={loading || (modalType === 'recinto' && !formRecinto.id_geografico)}
-                className="flex-1 px-6 py-3 bg-gradient-to-r from-[#1E3A8A] to-[#152a63] text-white rounded-xl font-bold hover:from-[#152a63] hover:to-[#0f1f4a] transition flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
+                className="flex-1 px-6 py-3 bg-gradient-to-r from-[#B91C1C] to-[#7F1D1D] text-white rounded-xl font-bold hover:from-[#7F1D1D] hover:to-[#450A0A] transition flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 {loading ? (
                   <>
